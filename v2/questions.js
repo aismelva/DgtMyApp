@@ -1,0 +1,12 @@
+const bank=[
+["Prioridad","Ante un STOP, aunque no veas tráfico, ¿qué haces?","Detener el vehículo","Reducir sin detenerte","Continuar si tienes prisa",0,"La señal obliga a detenerse.","RGC art. 151"],
+["Prioridad","Un peatón está cruzando por un paso señalizado. ¿Qué haces?","Acelerar","Cederle el paso","Pasar por detrás sin reducir",1,"El peatón tiene prioridad en el paso.","RGC art. 65"],
+["Seguridad","Si llueve y disminuye la adherencia, ¿qué conviene hacer?","Mantener siempre la misma velocidad","Frenar de golpe","Adaptar la velocidad y aumentar la separación",2,"La adherencia reducida dificulta la frenada.","RGC arts. 45 y 46"],
+["Maniobras","Antes de desplazarte a otro carril, ¿qué debes comprobar?","Que puedes hacerlo sin peligro","Solo la velocidad del motor","Que el vehículo es de color visible",0,"Debes respetar la prioridad del vehículo que ya circula por el carril.","RGC art. 74"],
+["Seguridad","¿Para qué sirve la distancia de seguridad?","Para impedir adelantamientos","Para poder detenerte sin colisionar","Para circular más rápido",1,"Debe permitir reaccionar ante una frenada brusca.","RGC art. 54"],
+["Maniobras","¿Puedes adelantar invadiendo el sentido contrario en una curva sin visibilidad?","Sí, tocando el claxon","Sí, si aceleras","No, en esa situación",2,"La falta de visibilidad impide comprobar que la maniobra es segura.","RGC art. 87"],
+["Prioridad","Al incorporarte a una glorieta señalizada sin indicación contraria, ¿a quién cedes el paso?","A quienes circulan dentro","A nadie","Solo a los camiones",0,"Los vehículos que circulan por la vía circular tienen prioridad.","RGC art. 57"],
+["Seguridad","Si te entra sueño al conducir, ¿qué es lo más seguro?","Subir el volumen de la radio","Parar en un lugar seguro y descansar","Acelerar para llegar antes",1,"El descanso es la medida eficaz contra la somnolencia.","Seguridad vial"],
+["Maniobras","¿Señalizar un cambio de carril te concede prioridad?","Sí, siempre","Solo de noche","No",2,"La señalización no sustituye la obligación de comprobar la seguridad.","RGC arts. 74 y 109"],
+["Seguridad","¿Qué efecto tiene una mayor velocidad sobre la distancia de frenado?","Aumenta","Disminuye","No cambia",0,"A mayor velocidad, mayor distancia necesaria para detenerse.","Seguridad vial"]
+].map((q,i)=>({id:i+1,topic:q[0],question:q[1],options:q.slice(2,5),correct:q[5],why:q[6],reference:q[7]}));
