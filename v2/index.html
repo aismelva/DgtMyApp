@@ -1,4 +1,1602 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101827"><title>DgtMyApp</title><link rel="manifest" href="manifest.json"><style>
-*{box-sizing:border-box}[hidden]{display:none!important}:root{font:16px system-ui;color-scheme:light}body{--bg:#edf2f8;--panel:#fff;--ink:#17283d;--muted:#52677e;--line:#cbd6e4;margin:0;background:var(--bg);color:var(--ink)}body.dark{color-scheme:dark;--bg:#101827;--panel:#1c2a40;--ink:#f0f5ff;--muted:#b0bfd5;--line:#35445a}main{max-width:680px;margin:auto;padding:24px 18px 110px}header{display:flex;align-items:center;justify-content:space-between}h1{font-size:26px;margin:0}h2{font-size:21px;margin:0 0 14px}p{line-height:1.5}.eyebrow,small{color:var(--muted);font-size:12px;letter-spacing:.04em}.panel,section{background:var(--panel);border-radius:20px;padding:20px;margin:16px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{background:var(--panel);border:0;border-radius:18px;padding:18px;min-height:110px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:12px;font-weight:650}.tile svg{width:26px;height:26px;color:#568de6}.hero{background:#2159bd;color:white;width:100%;border:0;border-radius:20px;text-align:left;padding:22px;margin:0 0 14px;display:block}.hero strong{display:block;font-size:23px;margin:8px 0}.hero small{color:#e1ebff}.bar{height:8px;background:var(--line);border-radius:20px;overflow:hidden}.bar i{display:block;background:#60a5fa;height:100%;width:0}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:12px}button:disabled{opacity:.5}button:focus-visible,a:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}.primary{background:#2159bd;color:white;border:0}nav{position:fixed;bottom:0;left:0;right:0;background:var(--panel);border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:5}nav button{border:0;background:transparent;flex:1;max-width:165px;font-size:12px;display:grid;justify-items:center;gap:4px;color:var(--muted)}nav button.active{color:#568de6;font-weight:bold}nav svg{width:23px;height:23px}#options button{display:block;width:100%;text-align:left;margin:8px 0}#status{color:var(--muted)}a{color:inherit}iframe{width:100%;height:650px;border:0;border-radius:14px}.metric{font-size:32px;font-weight:750;margin:8px 0}main{padding:24px 20px 116px}header{gap:16px;margin-bottom:12px}.eyebrow{margin:0 0 24px}.panel,section{margin:0 0 24px;padding:20px}.grid{gap:16px}.tile{min-height:120px;padding:20px;gap:12px}.hero{margin-bottom:16px;padding:24px}button,select{min-height:48px}#theme{min-width:48px}nav button{min-height:56px;padding:8px;gap:6px}#options{display:grid;gap:12px;margin:20px 0}#options button{margin:0;padding:16px}#study section p{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 0}#status:empty{display:none}#status:not(:empty){margin:16px 0}#quiz>button{margin:8px 8px 0 0}.metric{margin:12px 0}.panel p{margin:16px 0 0}main>small{display:block;margin-top:24px;line-height:1.6}@media(max-width:350px){main{padding-left:14px;padding-right:14px}.tile{padding:14px}.grid{gap:12px}} #options button.chosen{background:#2159bd;color:#fff;border:2px solid #2159bd;opacity:1;font-weight:650}#options button.chosen.correct{background:#166534;border-color:#166534}#options button.chosen.incorrect{background:#991b1b;border-color:#991b1b}#options button:disabled:not(.chosen){opacity:.75}#options button.chosen::after{content:" ✓ Seleccionada";display:block;font-size:12px;margin-top:8px}#options button.chosen.correct::after{content:"✓ Correcta"}#options button.chosen.incorrect::after{content:"✕ Incorrecta"} </style></head><body><main><header><h1>DgtMyApp</h1><button id="theme" aria-label="Cambiar tema">◐</button></header><p class="eyebrow">PERMISO B · APRENDE A CONDUCIR</p><div id="home"><div class="panel"><small>Tu porcentaje de aciertos</small><div class="metric" id="rate">—</div><div class="bar"><i id="bar"></i></div><p id="summary">Empieza a practicar para ver tu progreso.</p></div><button class="hero" data-action="exam"><small>SIMULACRO DGT</small><strong>Simulacro de examen →</strong><small>30 preguntas · 30 minutos</small></button><div class="grid" id="tiles"></div></div><div id="study" hidden><section><h2>Practica a tu ritmo</h2><p>La práctica prioriza preguntas poco vistas o falladas.</p><select id="topic"><option value="">Todos los temas</option></select><p><button id="practice">Practicar</button> <button id="review">Repasar fallos</button> <button id="exam" class="primary">Simulacro</button></p></section></div><p id="status" role="status"></p><section id="quiz" hidden><p id="progress"></p><h2 id="question"></h2><div id="options"></div><p id="feedback" aria-live="polite"></p><button id="prev">Anterior</button> <button id="next" class="primary">Siguiente</button> <button id="finish">Finalizar</button></section><section id="examReview" hidden></section><div id="visual" hidden><section><h2>Aprendizaje visual</h2><p>Observa la maniobra y decide si es correcta.</p><label for="visualScene">Situación</label><select id="visualScene" style="width:100%;margin:12px 0 16px"></select><svg id="visualRoad" viewBox="0 0 360 220" role="img" aria-label="Animación de tráfico" style="width:100%;border-radius:16px;display:block"></svg><div style="display:flex;flex-wrap:wrap;gap:12px;margin:16px 0"><button id="visualPlay" class="primary">Reproducir</button><button id="visualReset">Reiniciar</button><select id="visualSpeed" aria-label="Velocidad de reproducción"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div><div class="bar"><i id="visualBar"></i></div><p id="visualPrompt"></p><div style="display:flex;flex-wrap:wrap;gap:12px"><button id="visualYes">Correcta</button><button id="visualNo">Incorrecta</button></div><p id="visualFeedback" aria-live="polite"></p></section></div><div id="tracking" hidden><section><h2>Tu progreso</h2><p id="stats"></p><h3>Resultados por tema</h3><ul id="topicStats"></ul><button data-action="review">Repasar fallos</button></section></div><small>Versión 0.2 · 300 preguntas · material independiente, pendiente de revisión normativa completa.</small></main><nav id="nav" aria-label="Navegación principal"></nav><script src="../motion.js?v=128"></script><script src="visual.js?v=128"></script><script src="questions.js?v=128"></script><script src="engine.js?v=027"></script><script>
-(()=>{const icons={home:'<path d="M3 10l9-7 9 7v11h-6v-7H9v7H3z"/>',study:'<path d="M3 4h7l2 2 2-2h7v16h-7l-2 2-2-2H3z"/>',visual:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/>',tracking:'<path d="M4 20V12m8 8V4m8 16V8"/>',review:'<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/>',exam:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 10h6m-6 5h6"/>'};const svg=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[k]+'</svg>';const tabs=[['home','Inicio'],['study','Estudiar'],['visual','Visual'],['tracking','Progreso']];function tab(k){if(!finished&&k!=='study'){if(!confirm('¿Salir de la sesión? Se conservarán las respuestas al finalizar.'))return;finish()}for(const [id] of tabs)document.getElementById(id).hidden=id!==k;document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.tab===k);b.setAttribute('aria-current',b.dataset.tab===k?'page':'false')});window.scrollTo(0,0)}for(const [k,label] of tabs){let b=document.createElement('button');b.dataset.tab=k;b.innerHTML=svg(k)+label;b.onclick=()=>tab(k);document.getElementById('nav').append(b)}for(const [k,label] of [['study','Test por temas'],['visual','Aprendizaje visual'],['review','Repasar fallos'],['tracking','Estadísticas']]){let b=document.createElement('button');b.className='tile';b.innerHTML=svg(k)+label;b.onclick=()=>{tab(k==='review'?'study':k);if(k==='review')document.getElementById('review').click()};document.getElementById('tiles').append(b)}document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{tab('study');document.getElementById(b.dataset.action).click()});function refresh(){let pct=state.total?Math.round(100*state.correct/state.total):0;document.getElementById('rate').textContent=state.total?pct+' %':'—';document.getElementById('bar').style.width=pct+'%';document.getElementById('summary').textContent=state.total?state.correct+' aciertos de '+state.total+' respuestas':'Empieza a practicar para ver tu progreso.'}new MutationObserver(refresh).observe(document.getElementById('stats'),{childList:true,subtree:true});refresh();tab('home')})();
-</script></body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#101827" />
+    <title>DgtMyApp</title>
+    <link rel="manifest" href="manifest.json" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      :root {
+        font: 16px system-ui;
+        color-scheme: light;
+      }
+      body {
+        --bg: #edf2f8;
+        --panel: #fff;
+        --ink: #17283d;
+        --muted: #52677e;
+        --line: #cbd6e4;
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      body.dark {
+        color-scheme: dark;
+        --bg: #101827;
+        --panel: #1c2a40;
+        --ink: #f0f5ff;
+        --muted: #b0bfd5;
+        --line: #35445a;
+      }
+      main {
+        max-width: 680px;
+        margin: auto;
+        padding: 24px 18px 110px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      h1 {
+        font-size: 26px;
+        margin: 0;
+      }
+      h2 {
+        font-size: 21px;
+        margin: 0 0 14px;
+      }
+      p {
+        line-height: 1.5;
+      }
+      .eyebrow,
+      small {
+        color: var(--muted);
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+      .panel,
+      section {
+        background: var(--panel);
+        border-radius: 20px;
+        padding: 20px;
+        margin: 16px 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .tile {
+        background: var(--panel);
+        border: 0;
+        border-radius: 18px;
+        padding: 18px;
+        min-height: 110px;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 650;
+      }
+      .tile svg {
+        width: 26px;
+        height: 26px;
+        color: #568de6;
+      }
+      .hero {
+        background: #2159bd;
+        color: white;
+        width: 100%;
+        border: 0;
+        border-radius: 20px;
+        text-align: left;
+        padding: 22px;
+        margin: 0 0 14px;
+        display: block;
+      }
+      .hero strong {
+        display: block;
+        font-size: 23px;
+        margin: 8px 0;
+      }
+      .hero small {
+        color: #e1ebff;
+      }
+      .bar {
+        height: 8px;
+        background: var(--line);
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        background: #60a5fa;
+        height: 100%;
+        width: 0;
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--panel);
+        padding: 12px;
+      }
+      button:disabled {
+        opacity: 0.5;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #60a5fa;
+        outline-offset: 3px;
+      }
+      .primary {
+        background: #2159bd;
+        color: white;
+        border: 0;
+      }
+      nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: var(--panel);
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: center;
+        padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+        z-index: 5;
+      }
+      nav button {
+        border: 0;
+        background: transparent;
+        flex: 1;
+        max-width: 165px;
+        font-size: 12px;
+        display: grid;
+        justify-items: center;
+        gap: 4px;
+        color: var(--muted);
+      }
+      nav button.active {
+        color: #568de6;
+        font-weight: bold;
+      }
+      nav svg {
+        width: 23px;
+        height: 23px;
+      }
+      #options button {
+        display: block;
+        width: 100%;
+        text-align: left;
+        margin: 8px 0;
+      }
+      #status {
+        color: var(--muted);
+      }
+      a {
+        color: inherit;
+      }
+      iframe {
+        width: 100%;
+        height: 650px;
+        border: 0;
+        border-radius: 14px;
+      }
+      .metric {
+        font-size: 32px;
+        font-weight: 750;
+        margin: 8px 0;
+      }
+      main {
+        padding: 24px 20px 116px;
+      }
+      header {
+        gap: 16px;
+        margin-bottom: 12px;
+      }
+      .eyebrow {
+        margin: 0 0 24px;
+      }
+      .panel,
+      section {
+        margin: 0 0 24px;
+        padding: 20px;
+      }
+      .grid {
+        gap: 16px;
+      }
+      .tile {
+        min-height: 120px;
+        padding: 20px;
+        gap: 12px;
+      }
+      .hero {
+        margin-bottom: 16px;
+        padding: 24px;
+      }
+      button,
+      select {
+        min-height: 48px;
+      }
+      #theme {
+        min-width: 48px;
+      }
+      nav button {
+        min-height: 56px;
+        padding: 8px;
+        gap: 6px;
+      }
+      #options {
+        display: grid;
+        gap: 12px;
+        margin: 20px 0;
+      }
+      #options button {
+        margin: 0;
+        padding: 16px;
+      }
+      #study section p {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 16px 0 0;
+      }
+      #status:empty {
+        display: none;
+      }
+      #status:not(:empty) {
+        margin: 16px 0;
+      }
+      #quiz > button {
+        margin: 8px 8px 0 0;
+      }
+      .metric {
+        margin: 12px 0;
+      }
+      .panel p {
+        margin: 16px 0 0;
+      }
+      main > small {
+        display: block;
+        margin-top: 24px;
+        line-height: 1.6;
+      }
+      @media (max-width: 350px) {
+        main {
+          padding-left: 14px;
+          padding-right: 14px;
+        }
+        .tile {
+          padding: 14px;
+        }
+        .grid {
+          gap: 12px;
+        }
+      }
+      #options button.chosen {
+        background: #2159bd;
+        color: #fff;
+        border: 2px solid #2159bd;
+        opacity: 1;
+        font-weight: 650;
+      }
+      #options button.chosen.correct {
+        background: #166534;
+        border-color: #166534;
+      }
+      #options button.chosen.incorrect {
+        background: #991b1b;
+        border-color: #991b1b;
+      }
+      #options button:disabled:not(.chosen) {
+        opacity: 0.75;
+      }
+      #options button.chosen::after {
+        content: " ✓ Seleccionada";
+        display: block;
+        font-size: 12px;
+        margin-top: 8px;
+      }
+      #options button.chosen.correct::after {
+        content: "✓ Correcta";
+      }
+      .question-image {
+        display: block;
+        width: 100%;
+        max-width: 460px;
+        margin: 12px auto 16px;
+        border-radius: 12px;
+      }
+      #options button.chosen.incorrect::after {
+        content: "✕ Incorrecta";
+      }
+      /* --- Aprendizaje: perfil, mascotas, insignias --- */
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      button,
+      select {
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      #profile .bar {
+        margin: 4px 0 8px;
+      }
+      #profile p {
+        margin: 12px 0 0;
+        font-size: 14px;
+      }
+      .mascot {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        background: var(--panel);
+        border-radius: 20px;
+        padding: 12px 16px;
+        margin: 0 0 16px;
+      }
+      #quiz .mascot {
+        background: transparent;
+        border: 1px dashed var(--line);
+        padding: 8px 12px;
+        margin: 12px 0 0;
+      }
+      .mascot p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.4;
+      }
+      .mascot-face {
+        flex: none;
+        width: 72px;
+        height: 72px;
+      }
+      .mascot-face svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .mascot-face.hop svg {
+        animation: hop 0.55s ease-out;
+      }
+      .mascot-face.shake svg {
+        animation: shake 0.45s ease-in-out;
+      }
+      @keyframes hop {
+        30% {
+          transform: translateY(-10px) rotate(-4deg);
+        }
+        60% {
+          transform: translateY(0) rotate(3deg);
+        }
+      }
+      @keyframes shake {
+        25% {
+          transform: translateX(-5px);
+        }
+        75% {
+          transform: translateX(5px);
+        }
+      }
+      /* --- Personajes animados: reposo en bucle + gestos al azar (los lanza mascot.js) --- */
+      .mascot-face svg {
+        overflow: visible;
+      }
+      .mascot-face .m-body,
+      .mascot-face .m-eye,
+      .mascot-face .m-wheel,
+      .mascot-face .m-extra,
+      .mascot-face .m-pupil,
+      .mascot-face .m-mouth {
+        transform-box: fill-box;
+        transform-origin: 50% 100%;
+      }
+      .mascot-face .m-eye,
+      .mascot-face .m-wheel,
+      .mascot-face .m-extra,
+      .mascot-face .m-mouth {
+        transform-origin: 50% 50%;
+      }
+      .mascot-face .m-body {
+        animation: m-bob 2.8s ease-in-out infinite;
+        animation-delay: var(--d, 0s);
+      }
+      .mascot-face .m-eye {
+        animation: m-blink 4.6s infinite;
+        animation-delay: var(--d, 0s);
+      }
+      .mascot-face .m-pupil {
+        animation: m-look 7s ease-in-out infinite;
+        animation-delay: var(--d, 0s);
+      }
+      .mascot-face .m-wheel {
+        animation: m-spin 2.6s linear infinite;
+      }
+      .mascot-face .m-extra {
+        animation: m-twinkle 1.4s ease-in-out infinite;
+      }
+      .mascot-face .mood-cheer .m-body {
+        animation: m-bounce 0.9s ease-in-out infinite;
+      }
+      .mascot-face .mood-cheer .m-wheel {
+        animation-duration: 0.7s;
+      }
+      .mascot-face .mood-sad .m-body {
+        animation: m-sway 3.4s ease-in-out infinite;
+      }
+      .mascot-face .mood-sad .m-extra {
+        animation: m-drip 1.9s ease-in infinite;
+      }
+      .mascot-face .mood-sad .m-wheel {
+        animation-duration: 9s;
+      }
+      .mascot-face .mood-shy .m-body {
+        animation: m-wobble 1.5s ease-in-out infinite;
+      }
+      .mascot-face .mood-think .m-body {
+        animation: m-tilt 3.6s ease-in-out infinite;
+      }
+      .mascot-face .mood-wink .m-mouth {
+        animation: m-talk 1.1s ease-in-out infinite;
+      }
+      .mascot-face .g-hop .m-body {
+        animation: m-hop 0.75s ease-out 2;
+      }
+      .mascot-face .g-wiggle .m-body {
+        animation: m-wiggle 0.9s ease-in-out 1;
+      }
+      .mascot-face .g-flip .m-body {
+        animation: m-flip 0.9s ease-in-out 1;
+        transform-origin: 50% 100%;
+      }
+      .mascot-face .g-peek .m-body {
+        animation: m-peek 1.2s ease-in-out 1;
+      }
+      .mascot-face .g-look .m-pupil {
+        animation: m-lookg 1.2s ease-in-out 1;
+      }
+      @keyframes m-bob {
+        50% {
+          transform: translateY(-1.6px) scale(1.012, 0.99);
+        }
+      }
+      @keyframes m-bounce {
+        40% {
+          transform: translateY(-5px) scale(0.98, 1.03);
+        }
+        70% {
+          transform: translateY(0) scale(1.03, 0.97);
+        }
+      }
+      @keyframes m-sway {
+        50% {
+          transform: rotate(-3deg) translateY(1px);
+        }
+      }
+      @keyframes m-wobble {
+        25% {
+          transform: rotate(-5deg);
+        }
+        75% {
+          transform: rotate(5deg);
+        }
+      }
+      @keyframes m-tilt {
+        40%,
+        70% {
+          transform: rotate(-5deg);
+        }
+      }
+      @keyframes m-blink {
+        0%,
+        92%,
+        100% {
+          transform: scaleY(1);
+        }
+        95% {
+          transform: scaleY(0.08);
+        }
+      }
+      @keyframes m-look {
+        0%,
+        35%,
+        100% {
+          transform: translateX(0);
+        }
+        45%,
+        60% {
+          transform: translateX(1.5px);
+        }
+        72%,
+        88% {
+          transform: translateX(-1.5px);
+        }
+      }
+      @keyframes m-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @keyframes m-twinkle {
+        50% {
+          transform: scale(1.25);
+          opacity: 0.55;
+        }
+      }
+      @keyframes m-drip {
+        0% {
+          transform: translateY(-2px);
+          opacity: 0;
+        }
+        20% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(9px);
+          opacity: 0;
+        }
+      }
+      @keyframes m-talk {
+        50% {
+          transform: scale(1.12, 1.25);
+        }
+      }
+      @keyframes m-hop {
+        40% {
+          transform: translateY(-10px) scale(0.96, 1.05);
+        }
+        75% {
+          transform: translateY(0) scale(1.05, 0.95);
+        }
+      }
+      @keyframes m-wiggle {
+        20% {
+          transform: rotate(-8deg);
+        }
+        40% {
+          transform: rotate(8deg);
+        }
+        60% {
+          transform: rotate(-5deg);
+        }
+        80% {
+          transform: rotate(4deg);
+        }
+      }
+      @keyframes m-flip {
+        50% {
+          transform: scaleX(-1);
+        }
+      }
+      @keyframes m-peek {
+        30%,
+        65% {
+          transform: translateX(-6px) rotate(-12deg);
+        }
+      }
+      @keyframes m-lookg {
+        30% {
+          transform: translate(-2px, -1px);
+        }
+        65% {
+          transform: translate(2px, 1px);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .mascot-face svg,
+        .mascot-face svg * {
+          animation: none !important;
+        }
+      }
+      .examrow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-top: 6px;
+        font-size: 0.9rem;
+      }
+      .examrow input {
+        min-height: 40px;
+        font: inherit;
+      }
+      .topicgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .topicbtn {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        align-items: stretch;
+        text-align: left;
+        min-height: 64px;
+      }
+      .topicbtn small {
+        color: var(--muted, #64748b);
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 6px 0;
+      }
+      .chips .chip[aria-pressed="true"] {
+        background: var(--primary, #1d4ed8);
+        color: #fff;
+        border-color: transparent;
+      }
+      #signSearch {
+        width: 100%;
+        min-height: 44px;
+        font: inherit;
+        box-sizing: border-box;
+        margin: 4px 0;
+      }
+      .signgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+        gap: 8px;
+        margin-top: 8px;
+      }
+      .signbtn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        padding: 6px 2px;
+        min-height: 88px;
+      }
+      .signbtn img {
+        width: 56px;
+        height: 56px;
+        object-fit: contain;
+      }
+      .signdetail {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 10px;
+        margin: 8px 0;
+      }
+      .signdetail small {
+        display: block;
+        color: var(--muted, #64748b);
+      }
+      .signbig img {
+        width: 92px;
+        height: 92px;
+        flex: none;
+        object-fit: contain;
+      }
+      .signpic {
+        display: flex;
+        justify-content: center;
+        padding: 8px 0;
+      }
+      #matchBox {
+        margin-top: 12px;
+      }
+      .matchcol {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+        gap: 8px;
+      }
+      .matchcol button {
+        padding: 6px;
+      }
+      .matchcol img {
+        width: 100%;
+        max-width: 84px;
+        aspect-ratio: 1;
+        object-fit: contain;
+      }
+      .matchnames {
+        display: grid;
+        gap: 6px;
+        margin-top: 10px;
+      }
+      .matchnames button {
+        text-align: left;
+        min-height: 44px;
+      }
+      #matchBox button.sel {
+        outline: 3px solid var(--accent, #2563eb);
+      }
+      #matchBox button.done {
+        background: #dcfce7;
+        border-color: #16a34a;
+        opacity: 0.75;
+      }
+      #matchBox button.bad {
+        background: #fee2e2;
+        border-color: #dc2626;
+      }
+      .signdetail .credit {
+        display: block;
+        margin-top: 4px;
+        opacity: 0.75;
+      }
+      .signpic img {
+        width: 150px;
+        height: 150px;
+        object-fit: contain;
+      }
+      .hintrow {
+        margin: 0 0 4px;
+        text-align: right;
+      }
+      #options button.discarded {
+        opacity: 0.4;
+        text-decoration: line-through;
+      }
+      .mrow {
+        margin: 12px 0;
+      }
+      .mrow small {
+        display: block;
+        margin-bottom: 4px;
+      }
+      #insights section h3 {
+        margin: 0 0 10px;
+        font-size: 17px;
+      }
+      #insights ol,
+      #insights ul {
+        padding-left: 20px;
+        line-height: 1.5;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chip {
+        font-size: 13px;
+        padding: 8px 12px;
+        min-height: 36px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+      .chip.off {
+        opacity: 0.5;
+      }
+      .chip.on {
+        background: #2159bd;
+        color: #fff;
+        border-color: #2159bd;
+      }
+      .days {
+        display: flex;
+        align-items: flex-end;
+        gap: 8px;
+        height: 110px;
+      }
+      .daycol {
+        flex: 1;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 4px;
+      }
+      .daycol i {
+        display: block;
+        width: 100%;
+        min-height: 3px;
+        background: #60a5fa;
+        border-radius: 4px 4px 0 0;
+      }
+      body[data-accent="green"] .hero,
+      body[data-accent="green"] .primary,
+      body[data-accent="green"] .chip.on,
+      body[data-accent="green"] #options button.chosen {
+        background: #1d7a46;
+        border-color: #1d7a46;
+      }
+      body[data-accent="orange"] .hero,
+      body[data-accent="orange"] .primary,
+      body[data-accent="orange"] .chip.on,
+      body[data-accent="orange"] #options button.chosen {
+        background: #b85a0b;
+        border-color: #b85a0b;
+      }
+      body[data-accent="violet"] .hero,
+      body[data-accent="violet"] .primary,
+      body[data-accent="violet"] .chip.on,
+      body[data-accent="violet"] #options button.chosen {
+        background: #6d3fc4;
+        border-color: #6d3fc4;
+      }
+      body[data-accent="green"] .bar i,
+      body[data-accent="orange"] .bar i,
+      body[data-accent="violet"] .bar i {
+        background: currentColor;
+      }
+      main {
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+      }
+
+      /* --- Portada: más amable y moderna --- */
+      header.top {
+        margin-bottom: 18px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand .eyebrow {
+        margin: 2px 0 0;
+      }
+      .logo {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        font-size: 24px;
+        background: linear-gradient(135deg, #dbeafe, #ede9fe);
+      }
+      body.dark .logo {
+        background: linear-gradient(135deg, #1e3a8a, #4c1d95);
+      }
+      #theme {
+        border-radius: 14px;
+      }
+      #home .panel {
+        margin: 0 0 16px;
+        padding: 18px;
+      }
+      #home .panel,
+      #home .tile {
+        border-radius: 22px;
+        box-shadow: 0 6px 22px rgba(23, 40, 61, 0.07);
+      }
+      body.dark #home .panel,
+      body.dark #home .tile {
+        box-shadow: none;
+        border: 1px solid var(--line);
+      }
+      .herocard {
+        --g1: #2563eb;
+        --g2: #7c3aed;
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, var(--g1), var(--g2));
+        color: #fff;
+        border-radius: 28px;
+        padding: 18px;
+        margin: 0 0 16px;
+        box-shadow: 0 14px 34px rgba(79, 70, 229, 0.28);
+      }
+      .herocard::before,
+      .herocard::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        pointer-events: none;
+      }
+      .herocard::before {
+        width: 190px;
+        height: 190px;
+        right: -60px;
+        top: -70px;
+      }
+      .herocard::after {
+        width: 120px;
+        height: 120px;
+        left: -40px;
+        bottom: -50px;
+      }
+      .herocard > * {
+        position: relative;
+        z-index: 1;
+      }
+      body[data-accent="green"] .herocard {
+        --g1: #15803d;
+        --g2: #0f766e;
+      }
+      body[data-accent="orange"] .herocard {
+        --g1: #ea580c;
+        --g2: #be123c;
+      }
+      body[data-accent="violet"] .herocard {
+        --g1: #7c3aed;
+        --g2: #c026d3;
+      }
+      .hello {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: 750;
+        margin: 2px 2px 12px;
+      }
+      .pill {
+        font-size: 14px;
+        font-weight: 650;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.2);
+        white-space: nowrap;
+      }
+      .herocard .mascot {
+        background: rgba(255, 255, 255, 0.16);
+        color: #fff;
+        margin: 0 0 14px;
+        border-radius: 20px;
+        backdrop-filter: blur(4px);
+      }
+      body .herocard .hero {
+        background: #fff;
+        color: #17283d;
+        border-radius: 20px;
+        margin: 0;
+        padding: 16px 18px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+        transition: transform 0.15s ease;
+      }
+      body .herocard .hero:active {
+        transform: scale(0.98);
+      }
+      .herocard .hero small {
+        color: #52677e;
+      }
+      .herocard .hero strong {
+        font-size: 21px;
+        margin: 4px 0;
+        color: #1d4ed8;
+      }
+      #profile .row {
+        margin-bottom: 10px;
+      }
+      #pLevel {
+        font-size: 19px;
+      }
+      .bar.thick {
+        height: 12px;
+        background: color-mix(in srgb, var(--line) 70%, transparent);
+      }
+      .bar.thick i {
+        background: linear-gradient(90deg, #38bdf8, #6366f1);
+        border-radius: 20px;
+        transition: width 0.6s ease;
+      }
+      .examcard {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .examcard .emoji,
+      .hero.alt .emoji {
+        display: grid;
+        place-items: center;
+        flex: none;
+        width: 48px;
+        height: 48px;
+        border-radius: 16px;
+        font-size: 24px;
+        background: linear-gradient(135deg, #fef3c7, #fde68a);
+      }
+      .examcard .examrow {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-weight: 650;
+      }
+      .examcard input {
+        font: inherit;
+        padding: 6px 8px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--bg);
+        color: inherit;
+      }
+      .examcard small {
+        display: block;
+        margin-top: 6px;
+      }
+      .statcard .metric {
+        font-size: 36px;
+        margin: 6px 0 10px;
+      }
+      body .hero.alt {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        background: var(--panel);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        box-shadow: 0 6px 22px rgba(23, 40, 61, 0.07);
+        margin: 0 0 16px;
+      }
+      body .hero.alt .emoji {
+        background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+      }
+      body .hero.alt small {
+        color: var(--muted);
+      }
+      body .hero.alt strong {
+        font-size: 19px;
+        margin: 4px 0;
+      }
+      #home .grid {
+        gap: 12px;
+      }
+      #home .tile {
+        border: 0;
+        min-height: 104px;
+        font-size: 15px;
+        transition: transform 0.15s ease;
+      }
+      #home .tile:active {
+        transform: scale(0.97);
+      }
+      #home .tile svg {
+        width: 40px;
+        height: 40px;
+        padding: 9px;
+        border-radius: 14px;
+        color: #4f46e5;
+        background: color-mix(in srgb, #6366f1 14%, transparent);
+      }
+      #ranking input[type="text"] {
+        font: inherit;
+        width: 100%;
+        padding: 12px;
+        margin: 6px 0 4px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: var(--bg);
+        color: inherit;
+      }
+      #ranking input::placeholder,
+      #signSearch::placeholder,
+      .examcard input::placeholder {
+        color: var(--muted);
+        opacity: 0.6;
+        font-style: italic;
+      }
+      #ranking details {
+        margin: 12px 0;
+      }
+      #ranking summary {
+        cursor: pointer;
+        font-weight: 650;
+        padding: 8px 0;
+      }
+      .codebig {
+        font: 700 clamp(16px, 5vw, 22px) ui-monospace, Consolas, monospace;
+        letter-spacing: 0.04em;
+        text-align: center;
+        padding: 16px 8px;
+        border-radius: 14px;
+        background: color-mix(in srgb, #6366f1 12%, transparent);
+        word-break: break-all;
+        user-select: all;
+      }
+      .rankme {
+        margin: 10px 0;
+        font-weight: 650;
+      }
+      .ranklist {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 6px;
+      }
+      .ranklist li {
+        display: grid;
+        grid-template-columns: 38px 1fr auto;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+        border-radius: 14px;
+        background: var(--bg);
+      }
+      .ranklist li.me {
+        outline: 2px solid #6366f1;
+        background: color-mix(in srgb, #6366f1 12%, var(--bg));
+      }
+      .ranklist .pos {
+        font-weight: 750;
+        text-align: center;
+      }
+      .ranklist .nm small {
+        display: block;
+      }
+      .ranklist .nm {
+        overflow-wrap: anywhere;
+        font-weight: 650;
+      }
+      .goalcard {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .ring {
+        --c: #22c55e;
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 76px;
+        height: 76px;
+        border-radius: 50%;
+        background: conic-gradient(var(--c) calc(var(--p) * 1%), color-mix(in srgb, var(--line) 70%, transparent) 0);
+        position: relative;
+        font-weight: 750;
+        font-size: 15px;
+      }
+      .ring::before {
+        content: "";
+        position: absolute;
+        inset: 8px;
+        border-radius: 50%;
+        background: var(--panel);
+      }
+      .ring span {
+        position: relative;
+      }
+      .goalinfo small {
+        display: block;
+        margin: 2px 0 8px;
+        line-height: 1.4;
+      }
+      .goalinfo .chips {
+        gap: 6px;
+      }
+      .goalinfo .chip {
+        padding: 6px 10px;
+        min-height: 36px;
+        font-size: 13px;
+      }
+
+      /* --- Espaciado: grupos de botones, textos y filtros --- */
+      section > * + h2 {
+        margin-top: 32px;
+      }
+      section > h2 + p {
+        margin-top: 8px;
+      }
+      .topicgrid {
+        margin: 14px 0 28px;
+      }
+      #signsBox {
+        margin-top: 28px;
+      }
+      .qnav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .qnav button {
+        margin: 0;
+        padding-left: 6px;
+        padding-right: 6px;
+        white-space: nowrap;
+      }
+      .btnrow,
+      section p:has(> button) {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin: 16px 0 0;
+      }
+      .chips,
+      .goalinfo .chips {
+        gap: 8px;
+        margin: 10px 0;
+      }
+      .matchnames {
+        gap: 8px;
+      }
+      .matchcol {
+        gap: 10px;
+      }
+      #ranking label {
+        display: block;
+        margin: 14px 0 4px;
+        font-weight: 650;
+      }
+      #ranking details {
+        margin: 16px 0;
+      }
+      #ranking summary {
+        margin-bottom: 8px;
+        padding: 10px 0;
+      }
+      #ranking details > label:first-of-type {
+        margin-top: 4px;
+      }
+      #ranking small {
+        display: block;
+        margin: 10px 0 0;
+        line-height: 1.5;
+      }
+      #ranking p {
+        margin: 14px 0 0;
+      }
+      #ranking #rankHello {
+        margin-top: 0;
+        font-size: 17px;
+        font-weight: 650;
+      }
+      #ranking .rankme {
+        margin: 14px 0;
+      }
+      #ranking #rankMsg:not(:empty) {
+        margin: 16px 0 0;
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: color-mix(in srgb, #f59e0b 16%, transparent);
+        line-height: 1.45;
+      }
+      .ranklist {
+        gap: 8px;
+      }
+      .ranklist li.empty {
+        display: block;
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: 20px 14px;
+        line-height: 1.5;
+        color: var(--muted);
+      }
+      .codebig {
+        margin: 14px 0;
+      }
+      .goalinfo small {
+        margin: 4px 0 10px;
+      }
+      #signsBox > p,
+      #signsBox > small,
+      #signsBox > input {
+        margin-top: 12px;
+      }
+      #signCount {
+        display: block;
+        margin: 8px 0 10px;
+      }
+      #matchBox {
+        margin-top: 20px;
+      }
+      #matchBox p {
+        margin: 12px 0 0;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar.thick i,
+        body .herocard .hero,
+        #home .tile {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="top">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">🚗</span>
+          <div>
+            <h1>DgtMyApp</h1>
+            <p class="eyebrow">PERMISO B · APRENDE A CONDUCIR</p>
+          </div>
+        </div>
+        <button id="theme" aria-label="Cambiar tema">◐</button>
+      </header>
+      <div id="home">
+        <div class="herocard">
+          <div class="hello">
+            <span id="greet">¡Hola!</span>
+            <span id="pStreak" class="pill"></span>
+          </div>
+          <div class="mascot" id="homeMascot">
+            <div class="mascot-face" id="homeFace"></div>
+            <p id="homeSay" aria-live="polite"></p>
+          </div>
+          <button class="hero" data-action="lesson">
+            <small>LECCIÓN DE HOY</small><strong>Empezar a aprender →</strong
+            ><small id="lessonInfo"></small>
+          </button>
+        </div>
+        <div class="panel goalcard" id="dailyCard">
+          <div class="ring" id="dailyRing" role="img" style="--p: 0"><span id="dailyNum">0/10</span></div>
+          <div class="goalinfo">
+            <strong>Meta de hoy</strong>
+            <small id="dailyText"></small>
+            <div id="dailyGoals" class="chips" role="group" aria-label="Tamaño de la meta diaria"></div>
+          </div>
+        </div>
+        <div class="panel" id="profile">
+          <div class="row">
+            <strong id="pLevel">Nivel 1</strong>
+          </div>
+          <div class="bar thick" role="progressbar" aria-label="Experiencia del nivel"><i id="xpBar"></i></div>
+          <small id="pXp"></small>
+          <p id="pLeague"></p>
+        </div>
+        <div class="panel examcard">
+          <span class="emoji" aria-hidden="true">🎯</span>
+          <div>
+            <label class="examrow" for="examDate">Fecha de mi examen <input type="date" id="examDate" /></label>
+            <small id="examCount"></small>
+          </div>
+        </div>
+        <div class="panel statcard">
+          <small>Tu porcentaje de aciertos</small>
+          <div class="metric" id="rate">—</div>
+          <div class="bar thick"><i id="bar"></i></div>
+          <p id="summary">Empieza a practicar para ver tu progreso.</p>
+        </div>
+        <button class="hero alt" data-action="exam">
+          <span class="emoji" aria-hidden="true">📝</span>
+          <span><small>SIMULACRO DGT</small><strong>Simulacro de examen →</strong
+          ><small>30 preguntas · 30 minutos</small></span>
+        </button>
+        <div class="grid" id="tiles"></div>
+      </div>
+      <div id="study" hidden>
+        <section>
+          <h2>Practica a tu ritmo</h2>
+          <p>La práctica prioriza preguntas poco vistas o falladas.</p>
+          <p>
+            <button id="lesson" class="primary">Lección de hoy</button>
+            <button id="practice">Practicar</button> <button id="review">Repasar fallos</button>
+            <button id="examHard">Simulacro difícil</button>
+            <button id="exam" class="primary">Simulacro</button>
+          </p>
+          <h2>Entrenamiento por temas</h2>
+          <p>Hasta 30 preguntas de un tema, sin tiempo y con pista. ⭐ marca tu tema más flojo.</p>
+          <div id="topicGrid" class="topicgrid"></div>
+          <div id="signsBox">
+            <h2>Catálogo de señales</h2>
+            <p>Toca una señal para ver qué significa. Son los dibujos oficiales.</p>
+            <div id="signGroups" class="chips"></div>
+            <input id="signSearch" type="search" placeholder="Buscar por código o nombre" aria-label="Buscar señal" />
+            <small id="signCount"></small>
+            <div id="signDetail" class="signdetail" hidden></div>
+            <div id="signGrid" class="signgrid"></div>
+            <p class="btnrow">
+              <button id="signQuiz" class="primary">Test de señales (20 preguntas)</button>
+              <button id="matchStart">Emparejar señales</button>
+            </p>
+            <div id="matchBox" hidden>
+              <h3>Emparejar señales</h3>
+              <p id="matchInfo" aria-live="polite"></p>
+              <div id="matchSigns" class="matchcol"></div>
+              <div id="matchNames" class="matchnames"></div>
+              <p class="btnrow"><button id="matchAgain" hidden>Otra ronda</button></p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <p id="status" role="status"></p>
+      <section id="quiz" hidden>
+        <p id="progress"></p>
+        <h2 id="question"></h2>
+        <div id="questionImage" hidden></div>
+        <p class="hintrow"><button id="hint" class="chip">Pista</button></p>
+        <div id="options"></div>
+        <p id="feedback" aria-live="polite"></p>
+        <div class="mascot" id="quizMascot" hidden>
+          <div class="mascot-face" id="quizFace"></div>
+          <p id="quizSay" aria-live="polite"></p>
+        </div>
+        <div class="qnav">
+          <button id="prev">Anterior</button>
+          <button id="next" class="primary">Siguiente</button>
+          <button id="finish">Finalizar</button>
+        </div>
+      </section>
+      <section id="examReview" hidden></section>
+      <div id="visual" hidden>
+        <section>
+          <h2>Aprendizaje visual</h2>
+          <p>Observa la maniobra y decide si es correcta.</p>
+          <label for="visualScene">Situación</label
+          ><select id="visualScene" style="width: 100%; margin: 12px 0 16px"></select
+          ><svg
+            id="visualRoad"
+            viewBox="0 0 360 220"
+            role="img"
+            aria-label="Animación de tráfico"
+            style="width: 100%; border-radius: 16px; display: block"
+          ></svg>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0">
+            <button id="visualPlay" class="primary">Reproducir</button
+            ><button id="visualReset">Reiniciar</button
+            ><select id="visualSpeed" aria-label="Velocidad de reproducción">
+              <option value=".5">0,5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+            </select>
+          </div>
+          <div class="bar"><i id="visualBar"></i></div>
+          <p id="visualPrompt"></p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <button id="visualYes">Correcta</button><button id="visualNo">Incorrecta</button>
+          </div>
+          <p id="visualFeedback" aria-live="polite"></p>
+        </section>
+      </div>
+      <div id="ranking" hidden>
+        <section>
+          <h2>Ranking</h2>
+          <div id="rankGuest">
+            <p>Compite con otras personas que preparan el teórico. Sin correo ni contraseña: eliges un apodo y recibes un código secreto para recuperar tu cuenta en otro móvil.</p>
+            <label for="rankNick">Tu apodo (3 a 16 caracteres)</label>
+            <input id="rankNick" type="text" inputmode="text" enterkeyhint="done" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Ej.: Conductor_92" />
+            <p class="btnrow"><button id="rankCreate" class="primary">Crear mi perfil</button></p>
+            <details>
+              <summary>Ya tengo un código</summary>
+              <label for="rankCodeIn">Tu código secreto</label>
+              <input id="rankCodeIn" type="text" inputmode="text" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX" />
+              <p class="btnrow"><button id="rankLogin">Entrar</button></p>
+            </details>
+            <small>Se publica solo tu apodo, tu nivel y tus puntos. No se guarda ningún dato personal y puedes borrar tu cuenta cuando quieras.</small>
+          </div>
+          <div id="rankCodeBox" hidden>
+            <p><strong>¡Listo! Guarda tu código secreto.</strong> Es la única forma de recuperar tu cuenta en otro dispositivo y no se puede volver a pedir.</p>
+            <p class="codebig" id="rankCodeText"></p>
+            <p class="btnrow">
+              <button id="rankCopy">Copiar código</button>
+              <button id="rankCodeOk" class="primary">Ya lo he guardado</button>
+            </p>
+          </div>
+          <div id="rankMain" hidden>
+            <p id="rankHello"></p>
+            <div id="rankScopes" class="chips" role="group" aria-label="Tipo de ranking"></div>
+            <small id="rankInfo"></small>
+            <p id="rankMe" class="rankme"></p>
+            <ol id="rankList" class="ranklist"></ol>
+            <p class="btnrow">
+              <button id="rankRefresh">Actualizar</button>
+              <button id="rankShowCode">Ver mi código</button>
+              <button id="rankLogout">Cerrar sesión</button>
+              <button id="rankDelete">Borrar mi cuenta</button>
+            </p>
+          </div>
+          <p id="rankMsg" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+      <div id="tracking" hidden>
+        <section>
+          <h2>Tu progreso</h2>
+          <p id="stats"></p>
+          <h3>Resultados por tema</h3>
+          <ul id="topicStats"></ul>
+          <button data-action="review">Repasar fallos</button>
+        </section>
+        <div id="insights"></div>
+      </div>
+      <small
+        >Versión 0.2 · 300 preguntas · material independiente. Las referencias indicadas se contrastaron con el texto consolidado del BOE; las marcadas como pendientes aún no.</small
+      >
+    </main>
+    <nav id="nav" aria-label="Navegación principal"></nav>
+    <script src="../motion.js?v=134"></script>
+    <script src="visual.js?v=136"></script>
+    <script src="questions.js?v=131"></script>
+    <script src="explanations.js"></script>
+    <script src="learning.js"></script>
+    <script src="mascot.js"></script>
+    <script src="signs.js"></script>
+    <script src="cloud.js"></script>
+    <script src="engine.js?v=028"></script>
+    <script>
+      (() => {
+        const icons = {
+          home: '<path d="M3 10l9-7 9 7v11h-6v-7H9v7H3z"/>',
+          study: '<path d="M3 4h7l2 2 2-2h7v16h-7l-2 2-2-2H3z"/>',
+          visual: '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/>',
+          tracking: '<path d="M4 20V12m8 8V4m8 16V8"/>',
+          ranking: '<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4v2a3 3 0 0 0 4 3m8-5h4v2a3 3 0 0 1-4 3M12 13v4m-4 3h8m-6-3h4"/>',
+          review: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/>',
+          exam: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 10h6m-6 5h6"/>',
+        };
+        const svg = (k) =>
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          icons[k] +
+          "</svg>";
+        const tabs = [
+          ["home", "Inicio"],
+          ["study", "Estudiar"],
+          ["visual", "Visual"],
+          ["ranking", "Ranking"],
+          ["tracking", "Progreso"],
+        ];
+        function tab(k) {
+          if (!finished && k !== "study") {
+            if (!confirm("¿Salir de la sesión? Se conservarán las respuestas al finalizar."))
+              return;
+            finish();
+          }
+          for (const [id] of tabs) document.getElementById(id).hidden = id !== k;
+          document.querySelectorAll("nav button").forEach((b) => {
+            b.classList.toggle("active", b.dataset.tab === k);
+            b.setAttribute("aria-current", b.dataset.tab === k ? "page" : "false");
+          });
+          window.scrollTo(0, 0);
+          if (k === "ranking" && typeof refreshRanking === "function") refreshRanking();
+        }
+        for (const [k, label] of tabs) {
+          let b = document.createElement("button");
+          b.dataset.tab = k;
+          b.innerHTML = svg(k) + label;
+          b.onclick = () => tab(k);
+          document.getElementById("nav").append(b);
+        }
+        for (const [k, label] of [
+          ["study", "Test por temas"],
+          ["visual", "Aprendizaje visual"],
+          ["review", "Repasar fallos"],
+          ["tracking", "Estadísticas"],
+        ]) {
+          let b = document.createElement("button");
+          b.className = "tile";
+          b.innerHTML = svg(k) + label;
+          b.onclick = () => {
+            tab(k === "review" ? "study" : k);
+            if (k === "review") document.getElementById("review").click();
+          };
+          document.getElementById("tiles").append(b);
+        }
+        document.querySelectorAll("[data-action]").forEach(
+          (b) =>
+            (b.onclick = () => {
+              tab("study");
+              document.getElementById(b.dataset.action).click();
+            }),
+        );
+        function refresh() {
+          let pct = state.total ? Math.round((100 * state.correct) / state.total) : 0;
+          document.getElementById("rate").textContent = state.total ? pct + " %" : "—";
+          document.getElementById("bar").style.width = pct + "%";
+          document.getElementById("summary").textContent = state.total
+            ? state.correct + " aciertos de " + state.total + " respuestas"
+            : "Empieza a practicar para ver tu progreso.";
+        }
+        new MutationObserver(refresh).observe(document.getElementById("stats"), {
+          childList: true,
+          subtree: true,
+        });
+        refresh();
+        tab("home");
+      })();
+    </script>
+  </body>
+</html>

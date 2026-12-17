@@ -1,0 +1,15 @@
+# Despliegue en Cloudflare: un solo Worker sirve la app (carpeta dist/) y la API del ranking (/api/*).
+# Pasos completos en docs/despliegue-cloudflare.md
+name = "dgtmyapp"
+main = "worker/index.mjs"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]   # solo /api pasa por el Worker; el resto lo sirve Cloudflare directamente
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dgtmyapp"
+database_id = "bc8ce574-ac26-4789-b3e1-0d8ac166553e"   # de: npx wrangler d1 create dgtmyapp

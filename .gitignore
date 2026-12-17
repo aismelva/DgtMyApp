@@ -1,0 +1,13 @@
+# Contenido de terceros (derechos del material original)
+Autoescuela_local/
+Autoescuela_local.zip
+node_modules/
+.claude/
+
+# Material de terceros, solo para consulta (no se copia ni se publica)
+DGT Exam/
+
+# Despliegue y desarrollo local del ranking
+dist/
+.wrangler/
+.dev.vars

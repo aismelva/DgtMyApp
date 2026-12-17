@@ -1,0 +1,328 @@
+{
+  "nota": "Dibujos oficiales de las señales de circulación españolas, sin modificar, descargados de Wikimedia Commons el 2026-12-15. Códigos y nombres: Catálogo oficial de señales verticales del RGC (anexo I). 48 son de dominio público; R-400a, R-400b, R-400c y R-500 (autor Gigillo83, CC BY-SA 3.0) y R-402 (autor Majafego, CC BY-SA 4.0) se usan con atribución, sin cambios.",
+  "senales": [
+    {
+      "codigo": "R-1",
+      "archivo": "signs/R-1.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r1.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-2",
+      "archivo": "signs/R-2.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r2,_2023_set.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-3",
+      "archivo": "signs/R-3.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r3.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-4",
+      "archivo": "signs/R-4.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r4.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-5",
+      "archivo": "signs/R-5.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r5.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-6",
+      "archivo": "signs/R-6.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r6.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-1",
+      "archivo": "signs/P-1.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_sign_p1.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-2",
+      "archivo": "signs/P-2.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p2.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-3",
+      "archivo": "signs/P-3.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p3.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-4",
+      "archivo": "signs/P-4.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p4.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-7",
+      "archivo": "signs/P-7.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p7.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-13a",
+      "archivo": "signs/P-13a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p13a.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-13b",
+      "archivo": "signs/P-13b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p13b.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-14a",
+      "archivo": "signs/P-14a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p14a.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-15a",
+      "archivo": "signs/P-15a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p15a.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-15b",
+      "archivo": "signs/P-15b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p15b.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-16a",
+      "archivo": "signs/P-16a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p16a.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-16b",
+      "archivo": "signs/P-16b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p16b.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-17",
+      "archivo": "signs/P-17.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p17.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-18",
+      "archivo": "signs/P-18.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p18.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-19",
+      "archivo": "signs/P-19.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p19.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-20b",
+      "archivo": "signs/P-20b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_P-20b.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-21a",
+      "archivo": "signs/P-21a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p21-a,_2023_set.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-22b",
+      "archivo": "signs/P-22b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_P-22b_(2023).svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-23",
+      "archivo": "signs/P-23.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p23.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-24",
+      "archivo": "signs/P-24.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p24.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-25",
+      "archivo": "signs/P-25.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p25.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-26",
+      "archivo": "signs/P-26.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p26.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-29",
+      "archivo": "signs/P-29.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p29.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-34",
+      "archivo": "signs/P-34.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_p34.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "P-50",
+      "archivo": "signs/P-50.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_sign_p50.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-100",
+      "archivo": "signs/R-100.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r100.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-101",
+      "archivo": "signs/R-101.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r101.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-301",
+      "archivo": "signs/R-301.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r301-100.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-302",
+      "archivo": "signs/R-302.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r302.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-303",
+      "archivo": "signs/R-303.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r303.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-304",
+      "archivo": "signs/R-304.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r304.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-305",
+      "archivo": "signs/R-305.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r305.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-306",
+      "archivo": "signs/R-306.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r306.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-307",
+      "archivo": "signs/R-307.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r307.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-308",
+      "archivo": "signs/R-308.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r308.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-501",
+      "archivo": "signs/R-501.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_R-501_(50).svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-1",
+      "archivo": "signs/S-1.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s1.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-3",
+      "archivo": "signs/S-3.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s3.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-5",
+      "archivo": "signs/S-5.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s5.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-13",
+      "archivo": "signs/S-13.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s13.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-17",
+      "archivo": "signs/S-17.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s17.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "S-23",
+      "archivo": "signs/S-23.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_s23.svg",
+      "licencia": "Dominio público (según la ficha de Wikimedia Commons)"
+    },
+    {
+      "codigo": "R-400a",
+      "archivo": "signs/R-400a.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r400a.svg",
+      "licencia": "CC BY-SA 3.0",
+      "autor": "Gigillo83"
+    },
+    {
+      "codigo": "R-400b",
+      "archivo": "signs/R-400b.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r400b.svg",
+      "licencia": "CC BY-SA 3.0",
+      "autor": "Gigillo83"
+    },
+    {
+      "codigo": "R-400c",
+      "archivo": "signs/R-400c.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r400c.svg",
+      "licencia": "CC BY-SA 3.0",
+      "autor": "Gigillo83"
+    },
+    {
+      "codigo": "R-402",
+      "archivo": "signs/R-402.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r402.svg",
+      "licencia": "CC BY-SA 4.0",
+      "autor": "Majafego"
+    },
+    {
+      "codigo": "R-500",
+      "archivo": "signs/R-500.svg",
+      "origen": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r500.svg",
+      "licencia": "CC BY-SA 3.0",
+      "autor": "Gigillo83"
+    }
+  ]
+}

@@ -1,0 +1,2711 @@
+{
+  "fuente": "BOE consolidado: RD 1428/2003 (RGC, BOE-A-2003-23514) y RDL 6/2015 (BOE-A-2015-11722), descargados el 2026-12-15, incluida la reforma RD 518/2026",
+  "criterio": "Solo se aplica una referencia si el texto respalda la respuesta marcada. \"weak\" = respaldo parcial, se deja pendiente. \"unsupported\" = consejo no recogido en el articulado.",
+  "resumen": {
+    "ref": 159,
+    "none": 125,
+    "pend": 16
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 132.1 y art. 56.5",
+      "proposed": "RGC art. 132.1 y art. 56.5",
+      "weak": false,
+      "evidence": "cuando la señal imponga una obligación de detención, no podrá reanudar su marcha el conductor",
+      "note": "currentRef art. 151 (ámbito urbano) es incorrecta."
+    },
+    {
+      "id": 2,
+      "verdict": "verified",
+      "applied": "RGC art. 65.1.a",
+      "proposed": "RGC art. 65.1.a",
+      "weak": false,
+      "evidence": "Los peatones tienen prioridad de paso... En los pasos para peatones debidamente señalizados",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "verdict": "verified",
+      "applied": "RGC arts. 45 y 46.1.g, k",
+      "proposed": "RGC arts. 45 y 46.1.g, k",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "verdict": "verified",
+      "applied": "RGC art. 74.2",
+      "proposed": "RGC art. 74.2",
+      "weak": false,
+      "evidence": "respetando la prioridad del que circule por el carril que se pretende ocupar",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "verdict": "verified",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "espacio libre que le permita detenerse, en caso de frenado brusco, sin colisionar con él",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "verdict": "verified",
+      "applied": "RGC art. 87.1.a",
+      "proposed": "RGC art. 87.1.a",
+      "weak": false,
+      "evidence": "Queda prohibido adelantar: En las curvas y cambios de rasante de visibilidad reducida",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "verdict": "verified",
+      "applied": "RGC art. 57.1.c",
+      "proposed": "RGC art. 57.1.c",
+      "weak": false,
+      "evidence": "En las glorietas, los que se hallen dentro de la vía circular tendrán preferencia de paso",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general; el texto no lo regula."
+    },
+    {
+      "id": 9,
+      "verdict": "verified",
+      "applied": "RGC art. 74.2",
+      "proposed": "RGC art. 74.2",
+      "weak": false,
+      "evidence": "deberá llevarse a efecto respetando la prioridad del que circule por el carril que se pretende ocupar",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Principio físico; no figura en los textos."
+    },
+    {
+      "id": 11,
+      "verdict": "verified",
+      "applied": "RGC art. 57.1",
+      "proposed": "RGC art. 57.1",
+      "weak": false,
+      "evidence": "el conductor está obligado a cederlo a los vehículos que se aproximen por su derecha",
+      "note": ""
+    },
+    {
+      "id": 12,
+      "verdict": "verified",
+      "applied": "RGC art. 133.1.a",
+      "proposed": "RGC art. 133.1.a",
+      "weak": false,
+      "evidence": "Señales y órdenes de los agentes de la autoridad... [primero en orden de preferencia, antes que semáforos]",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "verdict": "fix_ref",
+      "applied": "RGC anexo I, apdo. 4.2.a",
+      "proposed": "RGC anexo I, apdo. 4.2.a",
+      "weak": false,
+      "evidence": "Una luz roja no intermitente prohíbe el paso.",
+      "note": "currentRef art. 146 (señales de indicación) es incorrecta; ver también art. 143.2 que remite al anexo I apdo. 4."
+    },
+    {
+      "id": 14,
+      "verdict": "fix_ref",
+      "applied": "RGC anexo I, apdo. 4.2.c",
+      "proposed": "RGC anexo I, apdo. 4.2.c",
+      "weak": false,
+      "evidence": "los vehículos deben detenerse en las mismas condiciones que si se tratara de una luz roja fija",
+      "note": "currentRef art. 146 incorrecta."
+    },
+    {
+      "id": 15,
+      "verdict": "verified",
+      "applied": "RGC art. 82.1",
+      "proposed": "RGC art. 82.1",
+      "weak": false,
+      "evidence": "como norma general, el adelantamiento deberá efectuarse por la izquierda del vehículo",
+      "note": ""
+    },
+    {
+      "id": 16,
+      "verdict": "verified",
+      "applied": "RGC art. 84.1",
+      "proposed": "RGC art. 84.1",
+      "weak": false,
+      "evidence": "comprobar que en el carril que pretende utilizar para el adelantamiento existe espacio libre suficiente",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "verdict": "verified",
+      "applied": "RGC art. 86.2",
+      "proposed": "RGC art. 86.2",
+      "weak": false,
+      "evidence": "Se prohíbe al conductor del vehículo que va a ser adelantado aumentar la velocidad",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.a, b y art. 17.1",
+      "proposed": "RGC art. 46.1.a, b y art. 17.1",
+      "weak": false,
+      "evidence": "lugares en que sea previsible la presencia de niños",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "verdict": "verified",
+      "applied": "RGC art. 18.2",
+      "proposed": "RGC art. 18.2",
+      "weak": false,
+      "evidence": "Queda prohibido conducir utilizando cualquier tipo de casco de audio, auriculares",
+      "note": ""
+    },
+    {
+      "id": 20,
+      "verdict": "verified",
+      "applied": "RGC art. 117.1",
+      "proposed": "RGC art. 117.1",
+      "weak": false,
+      "evidence": "El conductor y los ocupantes de los vehículos estarán obligados a utilizar, debidamente abrochados, los cinturones",
+      "note": ""
+    },
+    {
+      "id": 21,
+      "verdict": "verified",
+      "applied": "RGC arts. 98.1 y 101.1",
+      "proposed": "RGC arts. 98.1 y 101.1",
+      "weak": false,
+      "evidence": "a cualquier hora del día por túneles... suficientemente iluminados, llevará encendido... el alumbrado de corto alcance o de cruce",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "verdict": "verified",
+      "applied": "RGC art. 102.1",
+      "proposed": "RGC art. 102.1",
+      "weak": false,
+      "evidence": "deberá ser sustituido por el de corto alcance o de cruce tan pronto como se aprecie la posibilidad de producir deslumbramiento",
+      "note": ""
+    },
+    {
+      "id": 23,
+      "verdict": "verified",
+      "applied": "RGC art. 106.2",
+      "proposed": "RGC art. 106.2",
+      "weak": false,
+      "evidence": "La luz antiniebla trasera solamente deberá llevarse encendida cuando las condiciones... sean especialmente desfavorables",
+      "note": ""
+    },
+    {
+      "id": 24,
+      "verdict": "verified",
+      "applied": "RGC arts. 108.1 y 109.1",
+      "proposed": "RGC arts. 108.1 y 109.1",
+      "weak": false,
+      "evidence": "Los conductores están obligados a advertir al resto de los usuarios de la vía acerca de las maniobras",
+      "note": ""
+    },
+    {
+      "id": 25,
+      "verdict": "verified",
+      "applied": "RGC art. 14.1.a",
+      "proposed": "RGC art. 14.1.a",
+      "weak": false,
+      "evidence": "dispuestos y, si fuera necesario, sujetos de tal forma que no puedan: Arrastrar, caer total o parcialmente",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "verdict": "verified",
+      "applied": "RGC art. 69",
+      "proposed": "RGC art. 69",
+      "weak": false,
+      "evidence": "los demás conductores adoptarán las medidas adecuadas... para facilitarles el paso",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "verdict": "verified",
+      "applied": "RGC art. 72.1 y 72.2",
+      "proposed": "RGC art. 72.1 y 72.2",
+      "weak": false,
+      "evidence": "cediendo el paso a los vehículos que circulen por aquélla",
+      "note": ""
+    },
+    {
+      "id": 28,
+      "verdict": "verified",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "de manera que siempre pueda detenerlo dentro de los límites de su campo de visión",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "verdict": "verified",
+      "applied": "RGC art. 133.1.d y e",
+      "proposed": "RGC art. 133.1.d y e",
+      "weak": false,
+      "evidence": "Señales verticales de circulación. e) Marcas viales.",
+      "note": ""
+    },
+    {
+      "id": 30,
+      "verdict": "verified",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "abrirlas o apearse de aquél sin haberse cerciorado previamente de que ello no implica peligro",
+      "note": ""
+    },
+    {
+      "id": 31,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 18.1",
+      "weak": true,
+      "evidence": "deberá cuidar especialmente de mantener la posición adecuada",
+      "note": "Reposacabezas y espejos no se mencionan; el texto respalda posición adecuada/campo de visión."
+    },
+    {
+      "id": 32,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1",
+      "proposed": "RGC art. 18.1",
+      "weak": false,
+      "evidence": "la atención permanente a la conducción... adecuada colocación de los objetos",
+      "note": ""
+    },
+    {
+      "id": 33,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 14.1.a y art. 18.1",
+      "weak": true,
+      "evidence": "no puedan: Arrastrar, caer total o parcialmente o desplazarse de manera peligrosa",
+      "note": "El art. 14 es sobre carga; art. 18.1 sobre colocación de objetos transportados."
+    },
+    {
+      "id": 34,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 19.1",
+      "proposed": "RGC art. 19.1",
+      "weak": false,
+      "evidence": "deberá permitir, en todo caso, la visibilidad diáfana del conductor sobre toda la vía",
+      "note": "Art. 19.1 trata de superficie acristalada; art. 18.1 'campo necesario de visión'."
+    },
+    {
+      "id": 35,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1 y art. 19.1",
+      "proposed": "RGC art. 18.1 y art. 19.1",
+      "weak": false,
+      "evidence": "el campo necesario de visión y la atención permanente a la conducción",
+      "note": ""
+    },
+    {
+      "id": 36,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "LTSV 14.1 solo trata drogas con prescripción; no hay texto sobre somnolencia por medicamentos."
+    },
+    {
+      "id": 37,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "No hay texto sobre el café; los arts. 20-28 RGC solo fijan tasas y pruebas."
+    },
+    {
+      "id": 38,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "RGC 18.2 y LTSV 13.3 permiten comunicación manos libres; el texto no declara que distraiga."
+    },
+    {
+      "id": 39,
+      "verdict": "fix_ref",
+      "applied": "LTSV art. 13.3",
+      "proposed": "LTSV art. 13.3",
+      "weak": false,
+      "evidence": "Se prohíbe la utilización durante la conducción de dispositivos de telefonía móvil, navegadores o cualquier otro medio",
+      "note": "Excepción manos libres; RGC 18.1 exceptúa el GPS de pantallas incompatibles. La respuesta correcta sigue siendo válida."
+    },
+    {
+      "id": 40,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general sobre fatiga; no figura en los textos."
+    },
+    {
+      "id": 41,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo psicológico; no figura en los textos."
+    },
+    {
+      "id": 42,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo de conducta; no figura en los textos."
+    },
+    {
+      "id": 43,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Razonamiento físico/general; no figura como tal en los textos."
+    },
+    {
+      "id": 44,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "No hay texto sobre alfombrillas."
+    },
+    {
+      "id": 45,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1 / LTSV art. 13.2",
+      "proposed": "RGC art. 18.1 / LTSV art. 13.2",
+      "weak": false,
+      "evidence": "que no haya interferencia entre el conductor y cualquiera de ellos",
+      "note": "Obliga a mantener libertad de movimientos y evitar interferencias."
+    },
+    {
+      "id": 46,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general sobre descansos; no figura en los textos."
+    },
+    {
+      "id": 47,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1 / LTSV art. 13.2",
+      "proposed": "RGC art. 18.1 / LTSV art. 13.2",
+      "weak": false,
+      "evidence": "la adecuada colocación de los objetos o animales transportados para que no haya interferencia",
+      "note": ""
+    },
+    {
+      "id": 48,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "Se prohíbe llevar abiertas las puertas del vehículo",
+      "note": ""
+    },
+    {
+      "id": 49,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 46.1.g",
+      "weak": true,
+      "evidence": "Al circular por pavimento deslizante",
+      "note": "Hojas mojadas no se citan expresamente; encaja como pavimento deslizante."
+    },
+    {
+      "id": 50,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 102.3 y art. 46.1.j",
+      "proposed": "RGC art. 102.3 y art. 46.1.j",
+      "weak": false,
+      "evidence": "reducirá la velocidad lo necesario, incluso hasta la detención total",
+      "note": ""
+    },
+    {
+      "id": 51,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Distancia de reaccion no definida en los textos."
+    },
+    {
+      "id": 52,
+      "verdict": "verified",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "Todo conductor está obligado a respetar los límites de velocidad establecidos y a tener en cuenta, además",
+      "note": ""
+    },
+    {
+      "id": 53,
+      "verdict": "verified",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "teniendo en cuenta especialmente la velocidad y las condiciones de adherencia y frenado",
+      "note": ""
+    },
+    {
+      "id": 54,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 45",
+      "weak": true,
+      "evidence": "las características y el estado de la vía, del vehículo y de su carga, las condiciones meteorológicas",
+      "note": "Consejo general de adaptar velocidad; art. 45 respalda adecuar la velocidad a las caracteristicas de la via."
+    },
+    {
+      "id": 55,
+      "verdict": "verified",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "siempre pueda detenerlo dentro de los límites de su campo de visión y ante cualquier obstáculo",
+      "note": ""
+    },
+    {
+      "id": 56,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.b",
+      "proposed": "RGC art. 46.1.b",
+      "weak": false,
+      "evidence": "así como al acercarse a mercados, centros docentes o a lugares en que sea previsible la presencia de niños",
+      "note": ""
+    },
+    {
+      "id": 57,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante",
+      "note": ""
+    },
+    {
+      "id": 58,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 53.1",
+      "weak": true,
+      "evidence": "sin que pueda realizarlo de forma brusca, para que no produzca riesgo de colisión",
+      "note": "Respalda frenar sin brusquedad; el beneficio de anticipar es consejo."
+    },
+    {
+      "id": 59,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "deberá dejar entre ambos un espacio libre que le permita detenerse, en caso de frenado brusco",
+      "note": "Ver tambien art. 53.1 (no reducir de forma brusca)."
+    },
+    {
+      "id": 60,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 45",
+      "weak": true,
+      "evidence": "las características y el estado de la vía, del vehículo y de su carga",
+      "note": "Respaldo general; ver tambien art. 60.5 (seguir indicaciones del personal de obras) y art. 148."
+    },
+    {
+      "id": 61,
+      "verdict": "verified",
+      "applied": "RGC art. 74.1",
+      "proposed": "RGC art. 74.1",
+      "weak": false,
+      "evidence": "cerciorarse de que la velocidad y la distancia de los vehículos [...] le permiten efectuar la maniobra sin peligro",
+      "note": ""
+    },
+    {
+      "id": 62,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 80.3",
+      "proposed": "RGC art. 80.3",
+      "weak": false,
+      "evidence": "Se prohíbe la maniobra de marcha atrás en autovías y autopistas",
+      "note": "Tambien art. 79.1 (prohibido cambio de sentido en autopistas y autovias salvo lugares habilitados)."
+    },
+    {
+      "id": 63,
+      "verdict": "verified",
+      "applied": "RGC art. 109.2.a",
+      "proposed": "RGC art. 109.2.a",
+      "weak": false,
+      "evidence": "la advertencia deberá concluir tan pronto como el vehículo haya adoptado su nueva trayectoria",
+      "note": ""
+    },
+    {
+      "id": 64,
+      "verdict": "verified",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "abrirlas o apearse de aquél sin haberse cerciorado previamente de que ello no implica peligro o entorpecimiento",
+      "note": ""
+    },
+    {
+      "id": 65,
+      "verdict": "verified",
+      "applied": "RGC art. 84.1",
+      "proposed": "RGC art. 84.1",
+      "weak": false,
+      "evidence": "existe espacio libre suficiente para que la maniobra no ponga en peligro ni entorpezca",
+      "note": ""
+    },
+    {
+      "id": 66,
+      "verdict": "verified",
+      "applied": "RGC art. 85.4",
+      "proposed": "RGC art. 85.4",
+      "weak": false,
+      "evidence": "guardando una anchura de seguridad de, al menos, 1,5 metros",
+      "note": "Vigente desde 1-10-2026 (RD 518/2026) para el apartado 4."
+    },
+    {
+      "id": 67,
+      "verdict": "verified",
+      "applied": "RGC art. 72.1",
+      "proposed": "RGC art. 72.1",
+      "weak": false,
+      "evidence": "deberá cerciorarse previamente [...] de que puede hacerlo sin peligro para los demás usuarios",
+      "note": ""
+    },
+    {
+      "id": 68,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Definicion de angulo muerto no figura en los textos."
+    },
+    {
+      "id": 69,
+      "verdict": "verified",
+      "applied": "RGC art. 81.1",
+      "proposed": "RGC art. 81.1",
+      "weak": false,
+      "evidence": "de haberse cerciorado, incluso apeándose o siguiendo las indicaciones de otra persona",
+      "note": ""
+    },
+    {
+      "id": 70,
+      "verdict": "verified",
+      "applied": "RGC art. 74.2",
+      "proposed": "RGC art. 74.2",
+      "weak": false,
+      "evidence": "respetando la prioridad del que circule por el carril que se pretende ocupar",
+      "note": ""
+    },
+    {
+      "id": 71,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.b",
+      "proposed": "RGC art. 46.1.b",
+      "weak": false,
+      "evidence": "los pasos de peatones no regulados por semáforo o agentes de la circulación",
+      "note": "Tambien 46.1.a (prever irrupcion de peatones)."
+    },
+    {
+      "id": 72,
+      "verdict": "verified",
+      "applied": "RGC art. 72.1",
+      "proposed": "RGC art. 72.1",
+      "weak": false,
+      "evidence": "incluso siguiendo las indicaciones de otra persona en caso necesario",
+      "note": ""
+    },
+    {
+      "id": 73,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Finalidad de los espejos es consejo general; no figura en los textos."
+    },
+    {
+      "id": 74,
+      "verdict": "verified",
+      "applied": "RGC art. 65.1.b",
+      "proposed": "RGC art. 65.1.b",
+      "weak": false,
+      "evidence": "Cuando un vehículo vaya a girar para entrar en otra vía y haya peatones cruzándola, aunque no exista paso",
+      "note": ""
+    },
+    {
+      "id": 75,
+      "verdict": "verified",
+      "applied": "RGC art. 85.3",
+      "proposed": "RGC art. 85.3",
+      "weak": false,
+      "evidence": "sin obligar a otros usuarios a modificar su trayectoria o velocidad",
+      "note": ""
+    },
+    {
+      "id": 76,
+      "verdict": "verified",
+      "applied": "RGC art. 56.5",
+      "proposed": "RGC art. 56.5",
+      "weak": false,
+      "evidence": "los conductores cederán siempre el paso a los vehículos que transiten por la vía preferente",
+      "note": "Tambien art. 58.1."
+    },
+    {
+      "id": 77,
+      "verdict": "verified",
+      "applied": "RGC art. 59.1",
+      "proposed": "RGC art. 59.1",
+      "weak": false,
+      "evidence": "ningún conductor deberá penetrar [...] si [...] pueda quedar detenido de forma que impida u obstruya la circulación transversal",
+      "note": ""
+    },
+    {
+      "id": 78,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.f",
+      "proposed": "RGC art. 46.1.f",
+      "weak": false,
+      "evidence": "Fuera de poblado al acercarse a vehículos inmovilizados en la calzada, a vehículos de auxilio prestando servicio",
+      "note": "El texto exige moderar velocidad fuera de poblado; en poblado seria art. 46.1.a/h generico. \"Seguir indicaciones\" apoyado por art. 60.5/141.1."
+    },
+    {
+      "id": 79,
+      "verdict": "verified",
+      "applied": "RGC art. 74.2",
+      "proposed": "RGC art. 74.2",
+      "weak": false,
+      "evidence": "respetando la prioridad del que circule por el carril que se pretende ocupar",
+      "note": ""
+    },
+    {
+      "id": 80,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Riesgo de visibilidad tapada es sentido comun; no figura como norma."
+    },
+    {
+      "id": 81,
+      "verdict": "verified",
+      "applied": "RGC art. 133.1.a",
+      "proposed": "RGC art. 133.1.a",
+      "weak": false,
+      "evidence": "Señales y órdenes de los agentes de la autoridad encargados de la vigilancia del tráfico",
+      "note": "Primer lugar en el orden de preferencia entre senales."
+    },
+    {
+      "id": 82,
+      "verdict": "verified",
+      "applied": "RGC art. 61.2",
+      "proposed": "RGC art. 61.2",
+      "weak": false,
+      "evidence": "el que llegue por ese extremo habrá de retroceder para dejar paso al otro",
+      "note": "Opcion marcada coherente (ceder); ver tambien art. 58.1."
+    },
+    {
+      "id": 83,
+      "verdict": "verified",
+      "applied": "RGC art. 17.1",
+      "proposed": "RGC art. 17.1",
+      "weak": false,
+      "evidence": "deberán adoptar las precauciones necesarias para su seguridad, especialmente cuando se trate de niños, ancianos, invidentes",
+      "note": ""
+    },
+    {
+      "id": 84,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 144.1 y art. 144.5",
+      "proposed": "RGC art. 144.1",
+      "weak": false,
+      "evidence": "indicar a los usuarios de la vía la proximidad y naturaleza de un peligro difícil de ser percibido a tiempo",
+      "note": "El art. 144.1 define el objeto de las señales de advertencia de peligro y el 144.5 remite al apartado 5 del anexo I (Catálogo) para su forma y color. Revisado al añadir el catálogo de señales."
+    },
+    {
+      "id": 85,
+      "verdict": "verified",
+      "applied": "RGC art. 133.1.b",
+      "proposed": "RGC art. 133.1.b",
+      "weak": false,
+      "evidence": "Señalización y balizamiento circunstancial que modifique el régimen normal de utilización de la vía",
+      "note": "Ver tambien art. 132.1 y 142.1."
+    },
+    {
+      "id": 86,
+      "verdict": "verified",
+      "applied": "RGC art. 96.1",
+      "proposed": "RGC art. 96.1",
+      "weak": false,
+      "evidence": "Ningún usuario de la vía deberá penetrar en un paso a nivel cuyas barreras [...] estén [...] en movimiento",
+      "note": ""
+    },
+    {
+      "id": 87,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 57.1",
+      "weak": true,
+      "evidence": "En defecto de señal que regule la preferencia de paso, el conductor está obligado a cederlo a los vehículos que se aproximen por su derecha",
+      "note": "El texto no regula expresamente el semaforo apagado; aplica art. 56.1 y 57.1."
+    },
+    {
+      "id": 88,
+      "verdict": "fix_ref",
+      "applied": "RGC anexo I, 5.2 apdo 4.2 (marca M-4.1)",
+      "proposed": "RGC anexo I, 5.2 apdo 4.2 (marca M-4.1)",
+      "weak": false,
+      "evidence": "una línea continua dispuesta a lo ancho de uno o varios carriles es una línea de detención",
+      "note": ""
+    },
+    {
+      "id": 89,
+      "verdict": "verified",
+      "applied": "RGC anexo I, 4.2.d",
+      "proposed": "RGC anexo I, 4.2.d",
+      "weak": false,
+      "evidence": "obligan a los conductores a extremar la precaución y, en su caso, ceder el paso",
+      "note": "Art. 143.2 remite al apdo 4 anexo I. Tambien: no eximen de otras senales que obliguen a detenerse."
+    },
+    {
+      "id": 90,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "La opcion correcta es generica; art. 147.1 solo describe finalidad de las marcas viales."
+    },
+    {
+      "id": 91,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "Todo conductor está obligado a respetar los límites de velocidad establecidos",
+      "note": "Tambien art. 47 y 132.1."
+    },
+    {
+      "id": 92,
+      "verdict": "verified",
+      "applied": "RGC art. 106.1",
+      "proposed": "RGC art. 106.1",
+      "weak": false,
+      "evidence": "también será obligatorio utilizar el alumbrado cuando existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad",
+      "note": ""
+    },
+    {
+      "id": 93,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 107",
+      "proposed": "RGC art. 107",
+      "weak": false,
+      "evidence": "se deberá reducir la velocidad hasta la que permita la detención del vehículo dentro de la zona iluminada",
+      "note": "Matiz: el RGC permite continuar con alumbrado inferior reduciendo velocidad si la averia es irreparable en ruta; la opcion marcada (detenerse y resolver) no la contradice pero conviene precisar."
+    },
+    {
+      "id": 94,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 101.1",
+      "weak": true,
+      "evidence": "llevará encendido, además del alumbrado de posición, el alumbrado de corto alcance o de cruce",
+      "note": "Respalda que posicion no sustituye al cruce; la funcion (presencia y anchura) no esta definida en el texto."
+    },
+    {
+      "id": 95,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.k",
+      "proposed": "RGC art. 46.1.k",
+      "weak": false,
+      "evidence": "En los casos de niebla densa, lluvia intensa, nevada o nubes de polvo o humo",
+      "note": "Moderar velocidad; aumentar separacion apoyado por art. 54.1."
+    },
+    {
+      "id": 96,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Limpieza de luces no figura en los textos."
+    },
+    {
+      "id": 97,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Estado/presion de neumaticos no figura en el RGC ni la Ley (reglamentacion de vehiculos)."
+    },
+    {
+      "id": 98,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Presion de neumaticos no figura en los textos."
+    },
+    {
+      "id": 99,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Avisos de presion de aceite no figuran en los textos."
+    },
+    {
+      "id": 100,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Averias de frenos: consejo general, no figura en los textos."
+    },
+    {
+      "id": 101,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 102,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 103,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 14.1.b",
+      "proposed": "RGC art. 14.1.b",
+      "weak": false,
+      "evidence": "dispuestos y, si fuera necesario, sujetos de tal forma que no puedan: Comprometer la estabilidad del vehículo",
+      "note": ""
+    },
+    {
+      "id": 104,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 105,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 106,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 107,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 129.2.a, 129.1 (LTSV art. 51.1)",
+      "proposed": "RGC art. 129.2.a, 129.1 (LTSV art. 51.1)",
+      "weak": false,
+      "evidence": "Detenerse de forma que no cree un nuevo peligro para la circulación",
+      "note": ""
+    },
+    {
+      "id": 108,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 109,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 110,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 130.3",
+      "proposed": "RGC art. 130.3",
+      "weak": false,
+      "evidence": "deberán salir del vehículo por el lado contrario al flujo de tráfico sin transitar o permanecer en los carriles",
+      "note": ""
+    },
+    {
+      "id": 111,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 112,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 113,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 114,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 130.3",
+      "proposed": "RGC art. 130.3",
+      "weak": false,
+      "evidence": "siempre que exista un lugar seguro fuera de la plataforma de circulación",
+      "note": ""
+    },
+    {
+      "id": 115,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 116,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 117,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 118,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 119,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 120,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 121,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 122,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.a",
+      "proposed": "RGC art. 46.1.a",
+      "weak": false,
+      "evidence": "pueda preverse racionalmente su irrupción en ella, principalmente si se trata de niños",
+      "note": ""
+    },
+    {
+      "id": 123,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 94.1.j",
+      "proposed": "RGC art. 94.1.j",
+      "weak": false,
+      "evidence": "En zonas señalizadas para uso exclusivo de minusválidos y pasos para peatones",
+      "note": ""
+    },
+    {
+      "id": 124,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.a",
+      "proposed": "RGC art. 46.1.a",
+      "weak": false,
+      "evidence": "cuando haya peatones ... o pueda preverse racionalmente su irrupción en ella",
+      "note": ""
+    },
+    {
+      "id": 125,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 85.4",
+      "weak": true,
+      "evidence": "Cuando se adelante a peatones, animales, vehículos de tracción animal... deberá tener especial cuidado con la maniobra",
+      "note": "Reducir velocidad/dejar espacio es consecuencia del especial cuidado exigido; art. 46.1.c exige moderar velocidad con animales."
+    },
+    {
+      "id": 126,
+      "verdict": "fix_ref",
+      "applied": "LTSV art. 13.1",
+      "proposed": "LTSV art. 13.1",
+      "weak": false,
+      "evidence": "adoptar las precauciones necesarias ... personas con discapacidad o con problemas de movilidad",
+      "note": ""
+    },
+    {
+      "id": 127,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 64.2.b",
+      "weak": true,
+      "evidence": "Cuando para entrar en otra vía ... gire a la derecha o izquierda ... y haya un ciclista en sus proximidades",
+      "note": "Respalda el riesgo de ciclista; el texto no cita explicitamente el uso de espejos."
+    },
+    {
+      "id": 128,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 19.1",
+      "proposed": "RGC art. 19.1",
+      "weak": false,
+      "evidence": "deberá permitir, en todo caso, la visibilidad diáfana del conductor sobre toda la vía por la que circule",
+      "note": "Tambien RGC art. 18.1 (campo necesario de visión)."
+    },
+    {
+      "id": 129,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 130,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 131,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 132,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 133,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 117.1",
+      "proposed": "RGC art. 117.1",
+      "weak": false,
+      "evidence": "utilizar, debidamente abrochados, los cinturones de seguridad homologados",
+      "note": ""
+    },
+    {
+      "id": 134,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 135,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 117.3-117.4",
+      "weak": true,
+      "evidence": "sistemas de retención infantil homologados debidamente adaptados a su talla y peso",
+      "note": "Soporte parcial: el texto exige adaptacion a talla/peso e instalacion segun fabricante; nada sobre chaquetas voluminosas."
+    },
+    {
+      "id": 136,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1",
+      "proposed": "RGC art. 18.1",
+      "weak": false,
+      "evidence": "mantener ... el campo necesario de visión y la atención permanente a la conducción",
+      "note": "Tambien RGC art. 19.1."
+    },
+    {
+      "id": 137,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 138,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.2",
+      "proposed": "RGC art. 18.2",
+      "weak": false,
+      "evidence": "Queda prohibido conducir utilizando cualquier tipo de casco de audio, auriculares o instrumentos similares",
+      "note": ""
+    },
+    {
+      "id": 139,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 140,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 141,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 142,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 143,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 144,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 145,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 146,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 18.1",
+      "weak": true,
+      "evidence": "mantener su propia libertad de movimientos, el campo necesario de visión y la atención permanente",
+      "note": "Soporte indirecto."
+    },
+    {
+      "id": 147,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 148,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 86.2",
+      "proposed": "RGC art. 86.2",
+      "weak": false,
+      "evidence": "Se prohíbe al conductor del vehículo que va a ser adelantado aumentar la velocidad o efectuar maniobras que impidan o dificulten",
+      "note": ""
+    },
+    {
+      "id": 149,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 72.1",
+      "proposed": "RGC art. 72.1",
+      "weak": false,
+      "evidence": "deberá cerciorarse previamente ... de que puede hacerlo sin peligro para los demás usuarios",
+      "note": ""
+    },
+    {
+      "id": 150,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conduccion/seguridad no recogido en el RGC ni en la LTSV."
+    },
+    {
+      "id": 151,
+      "verdict": "verified",
+      "applied": "RGC art. 84.1",
+      "proposed": "RGC art. 84.1",
+      "weak": false,
+      "evidence": "comprobar que en el carril que pretende utilizar para el adelantamiento existe espacio libre suficiente",
+      "note": "Referencia anterior era un placeholder."
+    },
+    {
+      "id": 152,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general de conducción; el art. 109.1 solo dice que la señal luminosa permanece hasta terminar la maniobra."
+    },
+    {
+      "id": 153,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Principio general; RGC art. 85.2 solo regula el abandono de un adelantamiento, no cualquier maniobra."
+    },
+    {
+      "id": 154,
+      "verdict": "verified",
+      "applied": "RGC art. 109.1",
+      "proposed": "RGC art. 109.1",
+      "weak": false,
+      "evidence": "advertencias ópticas se efectuarán con antelación suficiente a la iniciación de la maniobra",
+      "note": "Ver también art. 74.1."
+    },
+    {
+      "id": 155,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo sobre ángulo muerto; no figura en el RGC."
+    },
+    {
+      "id": 156,
+      "verdict": "verified",
+      "applied": "RGC art. 59.1",
+      "proposed": "RGC art. 59.1",
+      "weak": false,
+      "evidence": "ningún conductor deberá penetrar con su vehículo en una intersección o en un paso para peatones",
+      "note": "Texto completo: si previsiblemente puede quedar detenido de forma que obstruya la circulación transversal."
+    },
+    {
+      "id": 157,
+      "verdict": "verified",
+      "applied": "RGC art. 65.1.a y art. 81.1",
+      "proposed": "RGC art. 65.1.a y art. 81.1",
+      "weak": false,
+      "evidence": "Los peatones tienen prioridad de paso, respecto de los vehículos, en ... aceras y demás zonas peatonales",
+      "note": "Art. 81.1: marcha atrás tras cerciorarse de que no constituye peligro; art. 72.1: ceder el paso al incorporarse."
+    },
+    {
+      "id": 158,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general; no figura en el RGC."
+    },
+    {
+      "id": 159,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo sobre uso de espejos; el RGC no lo regula (art. 74.2 solo exige respetar la prioridad del carril que se ocupa)."
+    },
+    {
+      "id": 160,
+      "verdict": "verified",
+      "applied": "RGC art. 74.2",
+      "proposed": "RGC art. 74.2",
+      "weak": false,
+      "evidence": "desplazamiento lateral que implique cambio de carril deberá llevarse a efecto respetando la prioridad del que circule por el carril",
+      "note": "Ver también art. 74.1 (cerciorarse antes de maniobrar)."
+    },
+    {
+      "id": 161,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Previsión de trayectoria del ciclista; no figura expresamente (art. 46.1.b solo exige velocidad moderada cerca de ciclos)."
+    },
+    {
+      "id": 162,
+      "verdict": "verified",
+      "applied": "RGC art. 73.1",
+      "proposed": "RGC art. 73.1",
+      "weak": false,
+      "evidence": "los demás conductores facilitarán, en la medida de lo posible, dicha maniobra",
+      "note": "Maniobra de incorporación regulada en art. 72.1."
+    },
+    {
+      "id": 163,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.h",
+      "proposed": "RGC art. 46.1.h",
+      "weak": false,
+      "evidence": "Se circulará a velocidad moderada y, si fuera preciso, se detendrá el vehículo ... a lugares de reducida visibilidad",
+      "note": "Incluye intersecciones en que no se goce de prioridad."
+    },
+    {
+      "id": 164,
+      "verdict": "verified",
+      "applied": "RGC art. 3.1",
+      "proposed": "RGC art. 3.1",
+      "weak": false,
+      "evidence": "conducir con la diligencia y precaución necesarias para evitar todo daño, propio o ajeno",
+      "note": "Ver también art. 59.1 y LTSV art. 13.1."
+    },
+    {
+      "id": 165,
+      "verdict": "verified",
+      "applied": "RGC art. 69",
+      "proposed": "RGC art. 69",
+      "weak": false,
+      "evidence": "los demás conductores adoptarán las medidas adecuadas ... para facilitarles el paso",
+      "note": "En autopistas/autovías con retención, art. 32.1 (carril de emergencia)."
+    },
+    {
+      "id": 166,
+      "verdict": "verified",
+      "applied": "RGC art. 95.3",
+      "proposed": "RGC art. 95.3",
+      "weak": false,
+      "evidence": "después de haberse cerciorado de que ... no existe riesgo de quedar inmovilizado dentro del paso",
+      "note": "Art. 96.1 prohíbe penetrar con barreras atravesadas (descarta rodearlas)."
+    },
+    {
+      "id": 167,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.a",
+      "proposed": "RGC art. 46.1.a",
+      "weak": false,
+      "evidence": "cuando haya peatones ... o pueda preverse racionalmente su irrupción en ella",
+      "note": "Ver también art. 46.1.b (pasos de peatones) y 65.1.a."
+    },
+    {
+      "id": 168,
+      "verdict": "verified",
+      "applied": "RGC art. 142.1 y anexo I ap. 2",
+      "proposed": "RGC art. 142.1 y anexo I ap. 2",
+      "weak": false,
+      "evidence": "La señalización circunstancial tiene por objeto regular la circulación adaptándola a las circunstancias cambiantes del tráfico",
+      "note": "Anexo I ap. 2 lista 'Desvío obligatorio' e 'Itinerario alternativo'. Art. 133.1.a: las órdenes de agentes prevalecen (descarta opción 1)."
+    },
+    {
+      "id": 169,
+      "verdict": "verified",
+      "applied": "RGC art. 65.1.b",
+      "proposed": "RGC art. 65.1.b",
+      "weak": false,
+      "evidence": "Cuando un vehículo vaya a girar para entrar en otra vía y haya peatones cruzándola, aunque no exista paso",
+      "note": ""
+    },
+    {
+      "id": 170,
+      "verdict": "verified",
+      "applied": "RGC art. 146.2.e",
+      "proposed": "RGC art. 146.2.e",
+      "weak": false,
+      "evidence": "Los paneles complementarios precisan el significado de la señal que complementan",
+      "note": "Art. 137.2: limitar alcance a ciertas categorías de usuarios o períodos."
+    },
+    {
+      "id": 171,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general; no figura el caso de marcas cubiertas por nieve."
+    },
+    {
+      "id": 172,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.c y art. 144.1",
+      "proposed": "RGC art. 46.1.c y art. 144.1",
+      "weak": false,
+      "evidence": "Cuando haya animales en la parte de la vía que se esté utilizando o pueda preverse racionalmente su irrupción",
+      "note": "Art. 144.1: las señales de peligro indican peligro difícil de percibir a tiempo."
+    },
+    {
+      "id": 173,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Se circulará a velocidad moderada ... Al circular por pavimento deslizante",
+      "note": "'Evitar maniobras bruscas' no figura literalmente; la parte de velocidad sí."
+    },
+    {
+      "id": 174,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.h",
+      "proposed": "RGC art. 46.1.h",
+      "weak": false,
+      "evidence": "Al aproximarse a pasos a nivel, a glorietas e intersecciones ... a lugares de reducida visibilidad o a estrechamientos",
+      "note": "Ver también art. 60.1 (preferencia en estrechamientos)."
+    },
+    {
+      "id": 175,
+      "verdict": "verified",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "adecuar la velocidad de su vehículo a ellas, de manera que siempre pueda detenerlo dentro de los límites de su campo de visión",
+      "note": "Art. 144.1: señales de peligro para que se cumplan las normas de comportamiento."
+    },
+    {
+      "id": 176,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "El art. 102.3 solo dice que el deslumbrado reducirá la velocidad hasta detenerse si hace falta; 'no mirar directamente a las luces' no figura. Opción 0 también es coherente con el texto."
+    },
+    {
+      "id": 177,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "El art. 106.2 permite en niebla 'la luz antiniebla delantera o la luz de corto o largo alcance'; la razón física es consejo general, no norma."
+    },
+    {
+      "id": 178,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo de mantenimiento; no figura en el RGC (art. 109.2.c solo menciona luces de frenado como advertencia)."
+    },
+    {
+      "id": 179,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Fenómeno fisiológico; no figura en el RGC."
+    },
+    {
+      "id": 180,
+      "verdict": "verified",
+      "applied": "RGC art. 98.1 y art. 106.2",
+      "proposed": "RGC art. 98.1 y art. 106.2",
+      "weak": false,
+      "evidence": "a cualquier hora del día en los túneles ... deben llevar encendido el alumbrado que corresponda",
+      "note": "Art. 106.2: la antiniebla trasera solo con condiciones especialmente desfavorables (descarta opción 1)."
+    },
+    {
+      "id": 181,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Mantenimiento; no figura en los textos."
+    },
+    {
+      "id": 182,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Mantenimiento; no figura en los textos."
+    },
+    {
+      "id": 183,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo mecánico; no figura en los textos."
+    },
+    {
+      "id": 184,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "El art. 19.1 exige visibilidad diáfana pero habla de láminas/adhesivos, no de suciedad."
+    },
+    {
+      "id": 185,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Neumáticos: regulado en reglamentación de vehículos, no en los textos aportados."
+    },
+    {
+      "id": 186,
+      "verdict": "verified",
+      "applied": "RGC art. 14.1",
+      "proposed": "RGC art. 14.1",
+      "weak": false,
+      "evidence": "dispuestos y, si fuera necesario, sujetos de tal forma que no puedan ... desplazarse de manera peligrosa",
+      "note": "Apartado b) estabilidad del vehículo."
+    },
+    {
+      "id": 187,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo de revisión previa; no figura en los textos."
+    },
+    {
+      "id": 188,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Mantenimiento; no figura en los textos."
+    },
+    {
+      "id": 189,
+      "verdict": "verified",
+      "applied": "RGC art. 14.1 y art. 15.5",
+      "proposed": "RGC art. 14.1 y art. 15.5",
+      "weak": false,
+      "evidence": "se deberán adoptar todas las precauciones convenientes para evitar daños o peligros a los demás usuarios",
+      "note": "Art. 15: la carga solo puede sobresalir en los casos y condiciones previstos; art. 15.6 exige señalización."
+    },
+    {
+      "id": 190,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.k",
+      "proposed": "RGC art. 46.1.k",
+      "weak": false,
+      "evidence": "se detendrá el vehículo cuando las circunstancias lo exijan, especialmente ... lluvia intensa",
+      "note": "Art. 45: poder detener el vehículo dentro del campo de visión."
+    },
+    {
+      "id": 191,
+      "verdict": "verified",
+      "applied": "RGC art. 129.1",
+      "proposed": "RGC art. 129.1",
+      "weak": false,
+      "evidence": "prestar su colaboración para evitar mayores peligros o daños",
+      "note": "También obliga a auxiliar o solicitar auxilio."
+    },
+    {
+      "id": 192,
+      "verdict": "verified",
+      "applied": "RGC art. 129.2.a",
+      "proposed": "RGC art. 129.2.a",
+      "weak": false,
+      "evidence": "Detenerse de forma que no cree un nuevo peligro para la circulación",
+      "note": "Para no implicados, art. 129.3."
+    },
+    {
+      "id": 193,
+      "verdict": "verified",
+      "applied": "RGC art. 129.2.d",
+      "proposed": "RGC art. 129.2.d",
+      "weak": false,
+      "evidence": "Prestar a los heridos el auxilio que resulte más adecuado, según las circunstancias, y, especialmente, recabar auxilio sanitario",
+      "note": ""
+    },
+    {
+      "id": 194,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo práctico; el RGC solo exige avisar (art. 129.2.e), no detalla datos de localización."
+    },
+    {
+      "id": 195,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.k",
+      "proposed": "RGC art. 46.1.k",
+      "weak": false,
+      "evidence": "se detendrá el vehículo cuando las circunstancias lo exijan, especialmente ... nubes de polvo o humo",
+      "note": "Art. 106.1: alumbrado obligatorio con nubes de humo."
+    },
+    {
+      "id": 196,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Consejo general; no figura en los textos."
+    },
+    {
+      "id": 197,
+      "verdict": "verified",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 46.1.f",
+      "weak": true,
+      "evidence": "Fuera de poblado al acercarse a vehículos inmovilizados en la calzada, a vehículos de auxilio prestando servicio",
+      "note": "Texto exige velocidad moderada; 'espacio' es consejo adicional."
+    },
+    {
+      "id": 198,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Seguridad general; el art. 129.1 solo habla genéricamente de evitar mayores peligros."
+    },
+    {
+      "id": 199,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Percepción visual; no figura en los textos."
+    },
+    {
+      "id": 200,
+      "verdict": "verified",
+      "applied": "RGC art. 46.1.b",
+      "proposed": "RGC art. 46.1.b",
+      "weak": false,
+      "evidence": "Al aproximarse a ciclos circulando ... Se circulará a velocidad moderada",
+      "note": "Art. 85.4: especial cuidado y separación lateral al adelantar ciclistas; art. 109: advertencia óptica de maniobras con el brazo."
+    },
+    {
+      "id": 201,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 94.2.e",
+      "proposed": "RGC art. 94.2.e",
+      "weak": false,
+      "evidence": "Queda prohibido estacionar: Sobre las aceras, paseos y demás zonas destinadas al paso de peatones.",
+      "note": ""
+    },
+    {
+      "id": 202,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 17.1",
+      "proposed": "RGC art. 17.1",
+      "weak": false,
+      "evidence": "adoptar las precauciones necesarias para su seguridad, especialmente cuando se trate de niños, ancianos",
+      "note": ""
+    },
+    {
+      "id": 203,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.e",
+      "proposed": "RGC art. 46.1.e",
+      "weak": false,
+      "evidence": "Al aproximarse a un autobús en situación de parada, principalmente si se trata de un autobús de transporte escolar.",
+      "note": ""
+    },
+    {
+      "id": 204,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 152.2",
+      "proposed": "RGC art. 152.2",
+      "weak": false,
+      "evidence": "adecuarán su comportamiento, especialmente la velocidad y la distancia, para no poner en peligro la integridad de los peatones",
+      "note": ""
+    },
+    {
+      "id": 205,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 206,
+      "verdict": "verified",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "sin haberse cerciorado previamente de que ello no implica peligro o entorpecimiento para otros usuarios, especialmente cuando se refiere a conductores de bicicletas",
+      "note": ""
+    },
+    {
+      "id": 207,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 208,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 209,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 210,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 4.2; LTSV art. 10.2",
+      "proposed": "RGC art. 4.2; LTSV art. 10.2",
+      "weak": false,
+      "evidence": "Se prohíbe arrojar, depositar o abandonar sobre la vía objetos o materias",
+      "note": ""
+    },
+    {
+      "id": 211,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 212,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 213,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 214,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 215,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 216,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 217,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 218,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 219,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "espacio libre que le permita detenerse, en caso de frenado brusco, sin colisionar con él",
+      "note": ""
+    },
+    {
+      "id": 220,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 46.1.k",
+      "weak": true,
+      "evidence": "se detendrá el vehículo cuando las circunstancias lo exijan, especialmente... niebla densa, lluvia intensa, nevada",
+      "note": "Referencia solo respalda moderar/detenerse; el detalle del lugar seguro no figura expreso."
+    },
+    {
+      "id": 221,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 222,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "tener en cuenta... las condiciones meteorológicas, ambientales y de circulación",
+      "note": ""
+    },
+    {
+      "id": 223,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 224,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 225,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "Art. 102.3 solo exige reducir velocidad ante deslumbramiento; el parasol/parabrisas no figura."
+    },
+    {
+      "id": 226,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 227,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 228,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "teniendo en cuenta especialmente la velocidad y las condiciones de adherencia y frenado",
+      "note": ""
+    },
+    {
+      "id": 229,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 230,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 231,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 232,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.d",
+      "proposed": "RGC art. 46.1.d",
+      "weak": false,
+      "evidence": "En los tramos con edificios de inmediato acceso a la parte de la vía que se esté utilizando.",
+      "note": ""
+    },
+    {
+      "id": 233,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "Se prohíbe llevar abiertas las puertas del vehículo",
+      "note": ""
+    },
+    {
+      "id": 234,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 235,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 17.1",
+      "proposed": "RGC art. 17.1",
+      "weak": false,
+      "evidence": "precauciones necesarias para su seguridad, especialmente cuando se trate de niños",
+      "note": ""
+    },
+    {
+      "id": 236,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.e",
+      "proposed": "RGC art. 46.1.e",
+      "weak": false,
+      "evidence": "Al aproximarse a un autobús en situación de parada, principalmente si se trata de un autobús de transporte escolar.",
+      "note": ""
+    },
+    {
+      "id": 237,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 238,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 45",
+      "proposed": "RGC art. 45",
+      "weak": false,
+      "evidence": "siempre pueda detenerlo dentro de los límites de su campo de visión y ante cualquier obstáculo",
+      "note": ""
+    },
+    {
+      "id": 239,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 240,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.i",
+      "proposed": "RGC art. 46.1.i",
+      "weak": false,
+      "evidence": "En el cruce con otro vehículo, cuando las circunstancias de la vía... no permitan realizarlo con seguridad.",
+      "note": ""
+    },
+    {
+      "id": 241,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 242,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.h",
+      "proposed": "RGC art. 46.1.h",
+      "weak": false,
+      "evidence": "a lugares de reducida visibilidad o a estrechamientos.",
+      "note": ""
+    },
+    {
+      "id": 243,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 244,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 245,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 246,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 247,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 248,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.c",
+      "proposed": "RGC art. 46.1.c",
+      "weak": false,
+      "evidence": "Cuando haya animales en la parte de la vía que se esté utilizando o pueda preverse racionalmente su irrupción en ella.",
+      "note": ""
+    },
+    {
+      "id": 249,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "Al circular por pavimento deslizante o cuando pueda salpicarse o proyectarse agua, gravilla u otras materias",
+      "note": ""
+    },
+    {
+      "id": 250,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 94.1.a",
+      "proposed": "RGC art. 94.1.a",
+      "weak": false,
+      "evidence": "Queda prohibido parar: En las curvas y cambios de rasante de visibilidad reducida",
+      "note": ""
+    },
+    {
+      "id": 251,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 252,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 253,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 254,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 108.1",
+      "proposed": "RGC art. 108.1",
+      "weak": false,
+      "evidence": "Los conductores están obligados a advertir al resto de los usuarios de la vía acerca de las maniobras",
+      "note": ""
+    },
+    {
+      "id": 255,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.a",
+      "proposed": "RGC art. 46.1.a",
+      "weak": false,
+      "evidence": "Se circulará a velocidad moderada y, si fuera preciso, se detendrá el vehículo",
+      "note": ""
+    },
+    {
+      "id": 256,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 110.1",
+      "proposed": "RGC art. 110.1",
+      "weak": false,
+      "evidence": "queda prohibido su uso inmotivado o exagerado",
+      "note": ""
+    },
+    {
+      "id": 257,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 85.4",
+      "proposed": "RGC art. 85.4",
+      "weak": false,
+      "evidence": "guardando una anchura de seguridad de, al menos, 1,5 metros",
+      "note": ""
+    },
+    {
+      "id": 258,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 17.1",
+      "proposed": "RGC art. 17.1",
+      "weak": false,
+      "evidence": "deberán adoptar las precauciones necesarias para su seguridad, especialmente cuando se trate de niños, ancianos, invidentes",
+      "note": ""
+    },
+    {
+      "id": 259,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.g",
+      "proposed": "RGC art. 46.1.g",
+      "weak": false,
+      "evidence": "cuando pueda salpicarse o proyectarse agua, gravilla u otras materias a los demás usuarios de la vía",
+      "note": ""
+    },
+    {
+      "id": 260,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 261,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 262,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 263,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 264,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 265,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 32.1",
+      "weak": true,
+      "evidence": "dejen un espacio libre para permitir el paso ante la aproximación de vehículos prioritarios",
+      "note": "Referencia aproximada: el carril de emergencia del art. 32 es el de autopistas/autovías con retención."
+    },
+    {
+      "id": 266,
+      "verdict": "fix_ref",
+      "applied": "Referencia pendiente de revisión",
+      "proposed": "RGC art. 65.1.a",
+      "weak": true,
+      "evidence": "Los peatones tienen prioridad de paso, respecto de los vehículos, en los pasos para peatones debidamente señalizados",
+      "note": "Aplica si es paso señalizado; la pregunta no lo especifica."
+    },
+    {
+      "id": 267,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 53.1",
+      "proposed": "RGC art. 53.1",
+      "weak": false,
+      "evidence": "sin que pueda realizarlo de forma brusca, para que no produzca riesgo de colisión con los vehículos que circulan detrás",
+      "note": ""
+    },
+    {
+      "id": 268,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 108.1",
+      "proposed": "RGC art. 108.1",
+      "weak": false,
+      "evidence": "Los conductores están obligados a advertir al resto de los usuarios de la vía acerca de las maniobras",
+      "note": ""
+    },
+    {
+      "id": 269,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 270,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 271,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 272,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 273,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 274,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 117.1",
+      "proposed": "RGC art. 117.1",
+      "weak": false,
+      "evidence": "El conductor y los ocupantes de los vehículos estarán obligados a utilizar, debidamente abrochados, los cinturones de seguridad homologados",
+      "note": ""
+    },
+    {
+      "id": 275,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 132.1",
+      "proposed": "RGC art. 132.1",
+      "weak": false,
+      "evidence": "obligados a obedecer las señales de la circulación que establezcan una obligación o una prohibición",
+      "note": ""
+    },
+    {
+      "id": 276,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 148",
+      "proposed": "RGC art. 148",
+      "weak": false,
+      "evidence": "Las obras y tareas de conservación que alteren de cualquier modo la circulación vial deberán hallarse señalizadas",
+      "note": ""
+    },
+    {
+      "id": 277,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 278,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.2",
+      "proposed": "RGC art. 18.2",
+      "weak": false,
+      "evidence": "Se prohíbe la utilización durante la conducción de dispositivos de telefonía móvil",
+      "note": ""
+    },
+    {
+      "id": 279,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "RGC 117.3 exige SRI homologados adaptados a talla y peso, pero no regula comprobar la instalación según instrucciones."
+    },
+    {
+      "id": 280,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 281,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 282,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1",
+      "proposed": "RGC art. 18.1",
+      "weak": false,
+      "evidence": "mantener su propia libertad de movimientos, el campo necesario de visión y la atención permanente a la conducción",
+      "note": ""
+    },
+    {
+      "id": 283,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 64.2",
+      "proposed": "RGC art. 64.2",
+      "weak": false,
+      "evidence": "Los conductores de bicicletas tienen prioridad de paso respecto a otros vehículos: cuando circulen por un carril bici",
+      "note": ""
+    },
+    {
+      "id": 284,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 285,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 286,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 287,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "RGC 130 regula señalizar y abandonar el vehículo en avería, no el cambio de rueda como tal."
+    },
+    {
+      "id": 288,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 289,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": "RGC 14.1 regula la sujeción de la carga, pero no el consejo de mantener distancia."
+    },
+    {
+      "id": 290,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 46.1.d",
+      "proposed": "RGC art. 46.1.d",
+      "weak": false,
+      "evidence": "En los tramos con edificios de inmediato acceso a la parte de la vía que se esté utilizando",
+      "note": ""
+    },
+    {
+      "id": 291,
+      "verdict": "fix_ref",
+      "applied": "LTSV art. 10.2",
+      "proposed": "LTSV art. 10.2",
+      "weak": false,
+      "evidence": "El conductor debe verificar que las placas de matrícula del vehículo no presentan obstáculos que impidan o dificulten su lectura",
+      "note": ""
+    },
+    {
+      "id": 292,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 114.1",
+      "proposed": "RGC art. 114.1",
+      "weak": false,
+      "evidence": "abrirlas o apearse de aquél sin haberse cerciorado previamente de que ello no implica peligro",
+      "note": ""
+    },
+    {
+      "id": 293,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1",
+      "proposed": "RGC art. 18.1",
+      "weak": false,
+      "evidence": "la adecuada colocación de los objetos o animales transportados para que no haya interferencia entre el conductor",
+      "note": ""
+    },
+    {
+      "id": 294,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 108.2",
+      "proposed": "RGC art. 108.2",
+      "weak": false,
+      "evidence": "dichas advertencias se harán utilizando la señalización luminosa del vehículo",
+      "note": ""
+    },
+    {
+      "id": 295,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 296,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "id": 297,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 18.1",
+      "proposed": "RGC art. 18.1",
+      "weak": false,
+      "evidence": "la adecuada colocación de los objetos o animales transportados para que no haya interferencia entre el conductor",
+      "note": ""
+    },
+    {
+      "id": 298,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 54.1",
+      "proposed": "RGC art. 54.1",
+      "weak": false,
+      "evidence": "dejar entre ambos un espacio libre que le permita detenerse, en caso de frenado brusco, sin colisionar con él",
+      "note": ""
+    },
+    {
+      "id": 299,
+      "verdict": "fix_ref",
+      "applied": "RGC art. 141.4",
+      "proposed": "RGC art. 141.4",
+      "weak": false,
+      "evidence": "el personal de obras en la vía y el de acompañamiento ... podrá regular el paso de vehículos",
+      "note": ""
+    },
+    {
+      "id": 300,
+      "verdict": "unsupported",
+      "applied": "Sin referencia normativa directa (consejo de conducción)",
+      "proposed": "",
+      "weak": false,
+      "evidence": "",
+      "note": ""
+    }
+  ]
+}
